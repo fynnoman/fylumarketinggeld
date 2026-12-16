@@ -32,7 +32,7 @@ export default function HomeContact() {
         <span>WhatsApp schreiben</span>
         <span className="fy-row__hint">Öffnet WhatsApp</span>
       </a>
-      <a className="fy-row" href="mailto:kontakt@fylumarketing.de">
+      <a className="fy-row fy-row--mail" href="mailto:kontakt@fylumarketing.de">
         <span style={{ overflowWrap: 'anywhere' }}>kontakt@fylumarketing.de</span>
         <span className="fy-row__hint">E-Mail</span>
       </a>

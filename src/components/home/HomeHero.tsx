@@ -1,5 +1,6 @@
 'use client';
 
+import { motion, useScroll, useTransform } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
@@ -28,6 +29,31 @@ const cells: Cell[] = [
   { kind: 'tile', color: 'var(--sand)', style: { gridColumn: '4', gridRow: '2' } },
   { kind: 'photo', src: '/galabau-eifler.jpeg', alt: 'Fynn Schulz mit dem Inhaber von Galabau Eifler', style: { gridColumn: '5 / span 2', gridRow: '2' }, phone: true, pos: '50% 62%' },
 ];
+
+// Jede Kachel bewegt sich beim Scrollen mit eigener Geschwindigkeit
+const speeds = [0.1, -0.16, 0.22, -0.08, 0.3, 0.18, -0.12, 0.26, -0.2];
+
+function Cell({ c, i }: { c: Cell; i: number }) {
+  const { scrollY } = useScroll();
+  // Bild verschiebt sich im Rahmen: Tiefe ohne Luecken im Mosaik
+  const y = useTransform(scrollY, (v) => Math.min(v, 900) * speeds[i % speeds.length] * 0.5);
+  const cls = `fy-c${i} ${c.phone ? '' : 'fy-d'}`;
+  if (c.kind === 'tile') return <div className={cls} style={{ ...c.style, background: c.color }} />;
+  return (
+    <div className={cls} style={c.style}>
+      <motion.div style={{ y, scale: 1.3, position: 'absolute', inset: 0 }}>
+        <Image
+          src={c.src}
+          alt={c.alt}
+          fill
+          priority={i < 3}
+          sizes="(max-width: 767px) 66vw, 34vw"
+          style={{ objectPosition: c.pos ?? 'center' }}
+        />
+      </motion.div>
+    </div>
+  );
+}
 
 export default function HomeHero() {
   const [open, setOpen] = useState(false);
@@ -72,23 +98,9 @@ export default function HomeHero() {
       </header>
 
       <div className="fy-band">
-        {cells.map((c, i) => {
-          const style = c.style;
-          const cls = `fy-c${i} ${c.phone ? '' : 'fy-d'}`;
-          if (c.kind === 'tile') return <div key={i} className={cls} style={{ ...style, background: c.color }} />;
-          return (
-            <div key={i} className={cls} style={style}>
-              <Image
-                src={c.src}
-                alt={c.alt}
-                fill
-                priority={i < 3}
-                sizes="(max-width: 767px) 66vw, 34vw"
-                style={{ objectPosition: c.pos ?? 'center' }}
-              />
-            </div>
-          );
-        })}
+        {cells.map((c, i) => (
+          <Cell key={i} c={c} i={i} />
+        ))}
       </div>
 
       <div className="fy-hero__body fy-wrap fy-grid">
