@@ -3,6 +3,7 @@
 import { motion, useInView } from 'framer-motion';
 import Link from 'next/link';
 import { useRef } from 'react';
+import Tilt3D from '@/components/three/Tilt3D';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -115,11 +116,12 @@ export default function LeistungenSection() {
         {/* Bento grid, 4 areas */}
         <div className="grid grid-cols-1 md:grid-cols-6 gap-4 md:gap-5">
           {/* Tile A, Editorial-Design (hero, ink glass) */}
+          <Tilt3D className="md:col-span-4 md:row-span-2">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.05, ease }}
-            className="relative md:col-span-4 md:row-span-2 rounded-3xl glass-ink text-white p-8 md:p-10 overflow-hidden group"
+            className="relative h-full rounded-3xl glass-ink text-white p-8 md:p-10 overflow-hidden group"
           >
             <span className="glass-edge glass-edge-dark" aria-hidden />
             <div
@@ -162,13 +164,15 @@ export default function LeistungenSection() {
               </ul>
             </div>
           </motion.div>
+          </Tilt3D>
 
           {/* Tile B, Wachstum (SEO/GEO/SEA/Landingpages) */}
+          <Tilt3D className="md:col-span-2 md:row-span-2">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.15, ease }}
-            className="relative md:col-span-2 md:row-span-2 rounded-3xl glass p-7 md:p-8 overflow-hidden group"
+            className="relative h-full rounded-3xl glass p-7 md:p-8 overflow-hidden group"
           >
             <span className="glass-edge" aria-hidden />
             <div aria-hidden className="glass-bloom-cyan absolute -bottom-24 -right-16 w-72 h-72 rounded-full opacity-60" />
@@ -211,13 +215,15 @@ export default function LeistungenSection() {
               </ul>
             </div>
           </motion.div>
+          </Tilt3D>
 
           {/* Tile C, Technik & Infrastruktur */}
+          <Tilt3D className="md:col-span-4">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.25, ease }}
-            className="relative md:col-span-4 rounded-3xl glass p-7 md:p-9 overflow-hidden group"
+            className="relative h-full rounded-3xl glass p-7 md:p-9 overflow-hidden group"
           >
             <span className="glass-edge" aria-hidden />
             <div aria-hidden className="glass-bloom-warm absolute -top-24 -left-16 w-72 h-72 rounded-full opacity-60" />
@@ -260,13 +266,15 @@ export default function LeistungenSection() {
               </ul>
             </div>
           </motion.div>
+          </Tilt3D>
 
           {/* Tile D, Partnerschaft & Konditionen */}
+          <Tilt3D className="md:col-span-2">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.32, ease }}
-            className="relative md:col-span-2 rounded-3xl glass p-7 overflow-hidden group"
+            className="relative h-full rounded-3xl glass p-7 overflow-hidden group"
           >
             <span className="glass-edge" aria-hidden />
             <div aria-hidden className="glass-bloom-cyan absolute -bottom-20 -right-16 w-64 h-64 rounded-full opacity-0 group-hover:opacity-70 transition-opacity duration-500" />
@@ -291,6 +299,7 @@ export default function LeistungenSection() {
               </p>
             </div>
           </motion.div>
+          </Tilt3D>
         </div>
       </div>
     </section>

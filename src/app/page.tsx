@@ -2,6 +2,7 @@ import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import LeistungenSection from '@/components/LeistungenSection';
 import HorizontalCases from '@/components/HorizontalCases';
+import SystemSection3D from '@/components/SystemSection3D';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import KontaktSection from '@/components/KontaktSection';
 import FAQSection from '@/components/FAQSection';
@@ -107,6 +108,7 @@ export default function Home() {
       <HeroSection />
       <KontaktSection />
       <LeistungenSection />
+      <SystemSection3D />
       <HorizontalCases />
       <TestimonialsSection />
       <FAQSection />

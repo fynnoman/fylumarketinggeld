@@ -6,6 +6,7 @@ import GtagLoader from "@/components/GtagLoader";
 import HiddenTaskeyLink from "@/components/HiddenTaskeyLink";
 import UtmCapture from "@/components/UtmCapture";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import SmoothScroll from "@/components/SmoothScroll";
 import { computeAggregateRating } from "@/lib/testimonials";
 import "./globals.css";
 
@@ -441,6 +442,7 @@ export default function RootLayout({
         <UtmCapture />
         <HiddenTaskeyLink />
         <WhatsAppButton />
+        <SmoothScroll />
         <CookieBanner />
         <GtagLoader />
       </body>
