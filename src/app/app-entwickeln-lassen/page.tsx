@@ -140,6 +140,9 @@ export default function AppEntwickelnLassenPage() {
               'App-Entwicklung aus dem Saarland: Web-Apps, PWAs, iOS und Android (React Native, Expo, Capacitor). Von Konzeption über UI/UX bis Deployment aus einer Hand.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             about: { '@type': 'Thing', name: 'App-Entwicklung' },
             speakable: {
               '@type': 'SpeakableSpecification',

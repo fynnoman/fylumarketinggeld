@@ -60,6 +60,9 @@ export default function SeoAgenturSaarlandPage() {
               "SEO-Agentur aus dem Saarland für Unternehmen jeder Phase im Saarland und deutschlandweit. Foundation, Content-Aufbau, Local SEO, laufende Betreuung.",
             inLanguage: "de-DE",
             isPartOf: { "@id": `${SITE}/#website` },
+            author: { "@id": `${SITE}/#fynn-schulz` },
+            publisher: { "@id": `${SITE}/#organization` },
+            dateModified: "2026-12-16",
             about: { "@type": "Thing", name: "Suchmaschinenoptimierung (SEO)" },
             speakable: {
               "@type": "SpeakableSpecification",

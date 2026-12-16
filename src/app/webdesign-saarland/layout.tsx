@@ -81,14 +81,6 @@ const serviceSchema = {
   url: URL,
 };
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Startseite", item: SITE },
-    { "@type": "ListItem", position: 2, name: "Webdesign Saarland", item: URL },
-  ],
-};
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -96,10 +88,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       {children}
     </>

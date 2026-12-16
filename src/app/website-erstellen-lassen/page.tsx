@@ -81,6 +81,9 @@ export default function WebsiteErstellenLassenPage() {
 							'Website erstellen lassen bei Fylu Marketing aus dem Saarland. Individuell konzipiert, technisch sauber, auf Conversion ausgelegt.',
 						inLanguage: 'de-DE',
 						isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+						author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+						publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+						dateModified: '2026-12-16',
 						mainEntity: { '@id': 'https://www.fylumarketing.de/website-erstellen-lassen#service' },
 						about: { '@type': 'Thing', name: 'Website-Erstellung' },
 						speakable: {

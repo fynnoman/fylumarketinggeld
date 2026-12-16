@@ -78,22 +78,6 @@ export default function SeoSaarlandPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'LocalBusiness',
-            name: 'Fylu Marketing · SEO Saarland',
-            description: 'SEO aus dem Saarland. Foundation, Google Business und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
-            url: 'https://www.fylumarketing.de/seo-saarland',
-            telephone: '+4915168488999',
-            email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
-            parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'Service',
             '@id': 'https://www.fylumarketing.de/seo-saarland#service',
             name: 'SEO Saarland',
@@ -127,6 +111,9 @@ export default function SeoSaarlandPage() {
               'SEO aus dem Saarland. Foundation, Betreuung und Content-Aufbau, auch für AI-Suchsysteme.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             mainEntity: { '@id': 'https://www.fylumarketing.de/seo-saarland#service' },
             about: { '@type': 'Thing', name: 'Suchmaschinenoptimierung (SEO)' },
             speakable: {

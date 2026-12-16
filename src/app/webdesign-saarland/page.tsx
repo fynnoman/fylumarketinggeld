@@ -101,25 +101,6 @@ export default function WebdesignSaarlandPage() {
       />
 
       {/* LocalBusiness Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'LocalBusiness',
-            name: 'Fylu Marketing · Webdesign Saarland',
-            description:
-              'Marketing-Agentur aus dem Saarland. Websites, die aus Besuchern Kunden machen. Für Unternehmen jeder Phase im Saarland und deutschlandweit.',
-            url: 'https://www.fylumarketing.de/webdesign-saarland',
-            telephone: '+4915168488999',
-            email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
-            geo: { '@type': 'GeoCoordinates', latitude: 49.3133, longitude: 6.7525 },
-            areaServed: [{ '@type': 'State', name: 'Saarland' }, { '@type': 'Country', name: 'Deutschland' }],
-            parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },
-          }),
-        }}
-      />
       {/* Service + WebPage Schema */}
       <script
         type="application/ld+json"
@@ -154,6 +135,9 @@ export default function WebdesignSaarlandPage() {
               'Webdesign aus dem Saarland für Unternehmen jeder Phase. Vom ersten Auftritt bis zur Skalierung.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             mainEntity: { '@id': 'https://www.fylumarketing.de/webdesign-saarland#service' },
             about: { '@type': 'Thing', name: 'Webdesign' },
             speakable: {

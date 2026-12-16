@@ -68,22 +68,6 @@ export default function GoogleAdsSaarlandPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             '@context': 'https://schema.org',
-            '@type': 'LocalBusiness',
-            name: 'Fylu Marketing · Google Ads Saarland',
-            description: 'Google Ads aus dem Saarland. Setup und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
-            url: 'https://www.fylumarketing.de/google-ads-saarland',
-            telephone: '+4915168488999',
-            email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
-            parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
             '@type': 'Service',
             '@id': 'https://www.fylumarketing.de/google-ads-saarland#service',
             name: 'Google Ads Saarland',
@@ -117,6 +101,9 @@ export default function GoogleAdsSaarlandPage() {
               'Google Ads aus dem Saarland: Setup, laufende Betreuung, Conversion-Tracking und Landing-Page-Optimierung für qualifizierte Anfragen.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             mainEntity: { '@id': 'https://www.fylumarketing.de/google-ads-saarland#service' },
             about: { '@type': 'Thing', name: 'Google Ads / SEA' },
             speakable: {

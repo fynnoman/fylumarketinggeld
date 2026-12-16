@@ -39,6 +39,9 @@ export default function ReferenzenPage() {
             name: 'Referenzen von Fylu Marketing',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             about: { '@id': 'https://www.fylumarketing.de/#organization' },
             breadcrumb: {
               '@type': 'BreadcrumbList',

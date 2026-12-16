@@ -144,6 +144,9 @@ export default function LocalSeoSaarlandPage() {
               'Google-Unternehmensprofil, NAP-Konsistenz, Reviews und lokale Backlinks aus dem Saarland.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             mainEntity: { '@id': 'https://www.fylumarketing.de/local-seo-saarland#service' },
             about: { '@type': 'Thing', name: 'Local SEO' },
             speakable: {

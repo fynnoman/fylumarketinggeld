@@ -128,6 +128,9 @@ export default function ProgrammiererSaarlandPage() {
               'Programmierung und Softwareentwicklung aus dem Saarland: Full-Stack (React, Next.js, TypeScript, Node.js, Python), Custom Software, ERP/CRM, SaaS, API- und AI-Integration.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             about: { '@type': 'Thing', name: 'Programmierung / Softwareentwicklung' },
             speakable: {
               '@type': 'SpeakableSpecification',

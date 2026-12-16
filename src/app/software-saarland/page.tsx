@@ -190,6 +190,9 @@ export default function SoftwareSaarlandPage() {
               'Softwareentwicklung aus dem Saarland: Custom Software, Web-Apps, SaaS, ERP/CRM, API- und AI-Integration. Moderner Stack (Next.js, React, TypeScript, Node.js, Python, PostgreSQL).',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            publisher: { '@id': 'https://www.fylumarketing.de/#organization' },
+            dateModified: '2026-12-16',
             about: { '@type': 'Thing', name: 'Softwareentwicklung' },
             speakable: {
               '@type': 'SpeakableSpecification',

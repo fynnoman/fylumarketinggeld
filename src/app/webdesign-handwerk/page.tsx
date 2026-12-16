@@ -68,21 +68,6 @@ export default function WebdesignHandwerkPage() {
 				dangerouslySetInnerHTML={{
 					__html: JSON.stringify({
 						'@context': 'https://schema.org',
-						'@type': 'LocalBusiness',
-						name: 'Fylu | Webdesign für Handwerker',
-						description: 'Webdesign speziell für Handwerksbetriebe. Modern, mobiloptimiert und bei Google sichtbar..',
-						url: 'https://www.fylumarketing.de/webdesign-handwerk',
-						telephone: '+4915168488999',
-						email: 'kontakt@fylumarketing.de',
-						address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
-					}),
-				}}
-			/>
-			<script
-				type="application/ld+json"
-				dangerouslySetInnerHTML={{
-					__html: JSON.stringify({
-						'@context': 'https://schema.org',
 						'@type': 'FAQPage', inLanguage: 'de-DE', speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '[data-speakable]'] },
 						mainEntity: faqs.map((f) => ({
 							'@type': 'Question',

@@ -143,61 +143,6 @@ export default async function RegionPage({
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "@id": `${url}#localbusiness`,
-            name: `Fylu | Webdesign ${region.city}`,
-            description: `Webdesign-Agentur aus dem Saarland für Unternehmen in ${region.city}. Professionelle Websites, lokale SEO und Google Ads.`,
-            url,
-            telephone: "+4915168488999",
-            email: "kontakt@fylumarketing.de",
-            image: "https://www.fylumarketing.de/herob.png",
-            logo: "https://www.fylumarketing.de/logo-fylu.webp",
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Heiligenbornstr. 7",
-              addressLocality: "Bous",
-              postalCode: "66359",
-              addressRegion: "Saarland",
-              addressCountry: "DE",
-            },
-            geo: { "@type": "GeoCoordinates", latitude: region.lat, longitude: region.lng },
-            openingHoursSpecification: [
-              {
-                "@type": "OpeningHoursSpecification",
-                dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                opens: "08:00",
-                closes: "20:00",
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                dayOfWeek: ["Saturday"],
-                opens: "10:00",
-                closes: "16:00",
-              },
-            ],
-            areaServed: [
-              { "@type": "City", name: region.city },
-              ...region.nearbyCities.map((c) => ({ "@type": "City", name: c })),
-              { "@type": "State", name: region.region },
-            ],
-            serviceArea: {
-              "@type": "GeoCircle",
-              geoMidpoint: { "@type": "GeoCoordinates", latitude: region.lat, longitude: region.lng },
-              geoRadius: "30000",
-            },
-            sameAs: [
-              "https://www.instagram.com/fylumarketing/",
-              "https://www.linkedin.com/in/fynn-schulz/",
-            ],
-            parentOrganization: { "@id": `${SITE}/#organization` },
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
             "@type": "Service",
             serviceType: "Webdesign",
             name: `Webdesign ${region.city}`,
@@ -248,6 +193,9 @@ export default async function RegionPage({
             description: `Moderne Websites für Unternehmen in ${region.city}. Aus dem Saarland, mit lokaler SEO und persönlicher Betreuung.`,
             inLanguage: "de-DE",
             isPartOf: { "@id": `${SITE}/#website` },
+            author: { "@id": `${SITE}/#fynn-schulz` },
+            publisher: { "@id": `${SITE}/#organization` },
+            dateModified: "2026-12-16",
             about: { "@type": "Thing", name: `Webdesign ${region.city}` },
             speakable: {
               "@type": "SpeakableSpecification",
