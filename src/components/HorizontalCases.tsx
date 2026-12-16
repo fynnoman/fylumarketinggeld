@@ -6,8 +6,6 @@ import Link from 'next/link';
 import { useRef, useState } from 'react';
 import type { Reference } from '@/lib/references';
 import { getFeaturedReferences } from '@/lib/references';
-import ScrollRise3D from '@/components/three/ScrollRise3D';
-import Tilt3D from '@/components/three/Tilt3D';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -122,11 +120,7 @@ export function CaseBlock({ data, index }: { data: Reference; index: number }) {
             isOdd ? 'lg:[direction:ltr]' : ''
           }`}
         >
-          <ScrollRise3D flip={isOdd}>
-            <Tilt3D max={4}>
-              <CaseCard data={data} index={index} />
-            </Tilt3D>
-          </ScrollRise3D>
+          <CaseCard data={data} index={index} />
         </div>
 
         {/* Text side */}

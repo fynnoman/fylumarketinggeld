@@ -1,18 +1,21 @@
-import Navbar from '@/components/Navbar';
-import HeroSection from '@/components/HeroSection';
-import LeistungenSection from '@/components/LeistungenSection';
-import HorizontalCases from '@/components/HorizontalCases';
-import SystemSection3D from '@/components/SystemSection3D';
-import TestimonialsSection from '@/components/TestimonialsSection';
-import KontaktSection from '@/components/KontaktSection';
-import FAQSection from '@/components/FAQSection';
-import Footer from '@/components/Footer';
+import './home.css';
+import HomeHero from '@/components/home/HomeHero';
+import HomeIntro from '@/components/home/HomeIntro';
+import HomeTryout from '@/components/home/HomeTryout';
+import HomeServices from '@/components/home/HomeServices';
+import HomeWork from '@/components/home/HomeWork';
+import HomeQuote from '@/components/home/HomeQuote';
+import HomeProcess from '@/components/home/HomeProcess';
+import HomeFaq from '@/components/home/HomeFaq';
+import HomeContact from '@/components/home/HomeContact';
+import HomeFooter from '@/components/home/HomeFooter';
+import RevealInit from '@/components/home/RevealInit';
 import { homeFaqs } from '@/lib/home-faqs';
 import { testimonials } from '@/lib/testimonials';
 
 export default function Home() {
   return (
-    <main>
+    <main className="fy">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -104,15 +107,17 @@ export default function Home() {
           }}
         />
       )}
-      <Navbar />
-      <HeroSection />
-      <KontaktSection />
-      <LeistungenSection />
-      <SystemSection3D />
-      <HorizontalCases />
-      <TestimonialsSection />
-      <FAQSection />
-      <Footer />
+      <HomeHero />
+      <HomeIntro />
+      <HomeTryout />
+      <HomeServices />
+      <HomeWork />
+      <HomeQuote />
+      <HomeProcess />
+      <HomeFaq />
+      <HomeContact />
+      <HomeFooter />
+      <RevealInit />
     </main>
   );
 }

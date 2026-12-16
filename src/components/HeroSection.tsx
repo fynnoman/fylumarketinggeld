@@ -1,16 +1,11 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import dynamic from 'next/dynamic';
 import Image from 'next/image';
-import { useRef } from 'react';
-import { useCan3D } from '@/components/three/useCan3D';
 import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from '@/lib/contact';
 import { trackEvent } from '@/lib/track';
 
 const ease = [0.22, 1, 0.36, 1] as const;
-
-const HeroLiquid = dynamic(() => import('@/components/three/HeroLiquid'), { ssr: false });
 
 const headlineLine1 = ['Wir', 'bauen'];
 const headlineLine2 = ['Marken,'];
@@ -51,12 +46,8 @@ function WordReveal({
 }
 
 export default function HeroSection() {
-  const sectionRef = useRef<HTMLElement>(null);
-  const can3D = useCan3D();
-
   return (
     <section
-      ref={sectionRef}
       aria-label="Fylu Cover"
       className="relative min-h-[100svh] w-full overflow-hidden bg-[var(--ink)] text-[#f7f4ee] isolate"
     >
@@ -78,7 +69,6 @@ export default function HeroSection() {
             sizes="100vw"
             className="object-cover object-[82%_center] md:object-[85%_center] lg:object-[88%_center]"
           />
-          {can3D && <HeroLiquid sectionRef={sectionRef} />}
         </motion.div>
 
         {/* Dunkles Layer fuer Abdunklung */}
