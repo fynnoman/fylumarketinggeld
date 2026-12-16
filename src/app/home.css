@@ -4,13 +4,13 @@
 
 .fy {
   --m: clamp(16px, 2.4vw, 36px);
-  --paper: #eeeeea;
+  --paper: #eef2f4;
   --white: #ffffff;
   --ink: #0c0e10;
   --ice: #a9e9f3;
   --ice-2: #c3f0f7;
   --petrol: #0e7490;
-  --sand: #e6e0d4;
+  --sand: #d6e8ee;
   --amber: #c2410c;
   --accent: #22d3ee;
   --accent-ink: #0c0e10;

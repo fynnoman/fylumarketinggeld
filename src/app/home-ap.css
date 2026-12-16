@@ -4,7 +4,7 @@
 
 .ap {
   --bg: #ffffff;
-  --gray: #eeeeea;
+  --gray: #eef2f4;
   --ink: #0c0e10;
   --soft: #4b4f55;
   --accent: #0e7490;
@@ -668,7 +668,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #eeeeea;
+  background: #eef2f4;
   display: grid;
   place-items: center;
   transition: transform 300ms var(--ease);
@@ -866,4 +866,94 @@
     transition-duration: 1ms !important;
     animation: none !important;
   }
+}
+
+/* ---------------- Ablauf als Weg ---------------- */
+.ap-flow {
+  background: #0c0e10;
+  color: #fff;
+  padding: clamp(96px, 12vw, 168px) 0;
+}
+.ap-flow__grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+.ap-flow__head {
+  position: sticky;
+  top: 96px;
+}
+.ap-flow__head h2 {
+  font-size: clamp(2.25rem, 1.5rem + 3vw, 3.5rem);
+  color: #fff;
+}
+.ap-flow__head p {
+  margin-top: 20px;
+  max-width: 40ch;
+  color: #c9ced4;
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  line-height: 1.55;
+}
+.ap-flow__head .ap-btn {
+  margin-top: 32px;
+}
+.ap-flow__list {
+  position: relative;
+  padding-left: clamp(28px, 4vw, 56px);
+}
+.ap-flow__track {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #23272c;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.ap-flow__track span {
+  position: absolute;
+  inset: 0;
+  background: #22d3ee;
+  transform-origin: top;
+  border-radius: 4px;
+}
+.ap-flow__list ol {
+  display: grid;
+  gap: clamp(48px, 6vw, 88px);
+}
+.ap-flow__list li h3 {
+  font-size: clamp(2rem, 1.2rem + 3.2vw, 4.25rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+  color: #3b4148;
+  transition: color 500ms var(--ease);
+}
+.ap-flow__list li p {
+  margin-top: 16px;
+  max-width: 52ch;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  line-height: 1.55;
+  color: #3b4148;
+  transition: color 500ms var(--ease);
+}
+.ap-flow__list li.is-on h3 {
+  color: #fff;
+}
+.ap-flow__list li.is-on p {
+  color: #c9ced4;
+}
+@media (max-width: 1023px) {
+  .ap-flow__grid {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+  .ap-flow__head {
+    position: static;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-flow__list li h3 { color: #fff; }
+  .ap-flow__list li p { color: #c9ced4; }
 }

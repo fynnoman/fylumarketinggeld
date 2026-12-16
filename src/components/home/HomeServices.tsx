@@ -4,9 +4,9 @@ import Link from 'next/link';
 const blocks = [
   {
     title: 'Marke',
-    img: '/oufa-foto.jpg',
-    pos: '50% 35%',
-    caption: 'Oufa Hairstyling, Saarbrücken',
+    img: '/milana.jpeg',
+    pos: '50% 30%',
+    caption: 'Milana Kollmann, Saarlouis',
     items: [
       'Positionierung und Naming',
       'Logo und Corporate Design',
@@ -31,9 +31,9 @@ const blocks = [
   },
   {
     title: 'Sichtbarkeit',
-    img: '/milana.jpeg',
-    pos: '50% 30%',
-    caption: 'Milana Kollmann, Saarlouis',
+    img: '/salif-hero.png',
+    pos: 'top center',
+    caption: 'SALIF Gebäudeservice, Pirmasens',
     items: [
       'Technisches SEO und Local SEO',
       'GEO für Google AI Overviews, ChatGPT und Perplexity',
