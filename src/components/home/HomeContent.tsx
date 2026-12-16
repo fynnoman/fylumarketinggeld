@@ -1,5 +1,6 @@
 import { company, companyFacts } from '@/lib/company';
 import { homeFaqs } from '@/lib/home-faqs';
+import QuoteText from './QuoteText';
 import { testimonials } from '@/lib/testimonials';
 
 
@@ -31,7 +32,7 @@ export function HomeQuotes() {
           {testimonials.slice(0, 3).map((t, i) => (
             <figure key={t.author} className="ap-quote" data-reveal style={d(i)}>
               {t.rating === 5 && <Stars />}
-              <blockquote>„{t.quote}“</blockquote>
+              <QuoteText text={t.quote} />
               <figcaption>
                 <strong>{t.author}</strong>
                 <span>{[t.role, t.company].filter(Boolean).join(', ')}</span>

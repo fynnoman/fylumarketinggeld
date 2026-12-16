@@ -1380,6 +1380,13 @@ a.fy-row:hover {
   .fy-row__hint {
     display: none;
   }
+  .fy-block__more,
+  .fy-hero .fy-link,
+  .fy-serv figcaption a,
+  .fy-work .fy-link {
+    display: inline-block;
+    padding-block: 10px;
+  }
   .fy-row--mail {
     font-size: 7.2vw;
   }

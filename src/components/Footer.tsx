@@ -39,7 +39,7 @@ export default function Footer() {
                 alt="Fylu Marketing | Logo"
                 width={132}
                 height={44}
-                className="h-11 w-auto"
+                className="h-11 w-auto brightness-0 invert"
               />
               <span className="text-sm text-stone-400 leading-none border-l border-white/15 pl-3">
                 Marketing

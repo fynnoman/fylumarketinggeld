@@ -875,3 +875,28 @@ h1, h2, h3, h4, h5, h6 {
   background: linear-gradient(180deg, transparent, currentColor 40%, currentColor 60%, transparent);
   opacity: 0.4;
 }
+
+/* ---------------- Mobile: Lesbarkeit und Tippflächen ---------------- */
+@media (max-width: 767px) {
+  h1,
+  h2 {
+    overflow-wrap: break-word;
+  }
+  /* Mini-Labels auf mindestens 12px anheben */
+  .text-\[10px\],
+  .text-\[11px\],
+  .editorial-eyebrow,
+  .editorial-eyebrow-inverse {
+    font-size: 12px !important;
+  }
+  /* Footer- und Brotkrumen-Links: komfortable Tippfläche */
+  footer li > a,
+  footer li > button,
+  main nav[class*='text-[11px]'] a {
+    display: inline-block;
+    padding-block: 7px;
+  }
+  footer ul[class*='space-y'] > * + * {
+    margin-top: 2px !important;
+  }
+}

@@ -8,7 +8,7 @@ export default function DatenschutzPage() {
           <Link href="/" className="text-white/80 hover:text-white mb-4 inline-block">
             ← Zurück zur Startseite
           </Link>
-          <h1 className="text-4xl md:text-5xl font-bold">Datenschutzerklärung</h1>
+          <h1 className="text-[2rem] leading-tight sm:text-4xl md:text-5xl font-bold break-words hyphens-auto">Datenschutzerklärung</h1>
         </div>
       </header>
 

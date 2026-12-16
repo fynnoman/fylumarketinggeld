@@ -192,8 +192,8 @@ export default function GeoPage() {
                   {compare.map(([k, a, b]) => (
                     <tr key={k}>
                       <th scope="row">{k}</th>
-                      <td>{a}</td>
-                      <td>{b}</td>
+                      <td data-label="SEO">{a}</td>
+                      <td data-label="GEO">{b}</td>
                     </tr>
                   ))}
                 </tbody>

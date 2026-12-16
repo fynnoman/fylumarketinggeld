@@ -9,7 +9,7 @@ export default function AGBPage() {
             ← Zurück zur Startseite
           </Link>
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-            <h1 className="text-4xl md:text-5xl font-bold">Allgemeine Geschäftsbedingungen (AGB)</h1>
+            <h1 className="text-[2rem] leading-tight sm:text-4xl md:text-5xl font-bold break-words hyphens-auto">Allgemeine Geschäftsbedingungen (AGB)</h1>
             <a 
               href="/agb_fylu.pdf" 
               download
