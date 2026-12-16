@@ -73,6 +73,8 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm text-stone-400">
               <li><Link href="/webdesign-saarland" className="hover:text-white transition-colors">Webdesign</Link></li>
               <li><Link href="/seo-saarland" className="hover:text-white transition-colors">SEO</Link></li>
+              <li><Link href="/geo-agentur-saarland" className="hover:text-white transition-colors">GEO für KI-Suche</Link></li>
+              <li><Link href="/local-seo-saarland" className="hover:text-white transition-colors">Local SEO</Link></li>
               <li><Link href="/google-ads-saarland" className="hover:text-white transition-colors">Google Ads</Link></li>
               <li><Link href="/software-saarland" className="hover:text-white transition-colors">Software</Link></li>
             </ul>

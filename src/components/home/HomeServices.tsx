@@ -43,6 +43,7 @@ const blocks = [
       'Conversion-Optimierung bestehender Seiten',
     ],
     more: { href: '/seo-saarland', label: 'Mehr über SEO' },
+    extra: { href: '/geo-agentur-saarland', label: 'Mehr über GEO' },
   },
   {
     title: 'Infrastruktur',
@@ -105,6 +106,11 @@ export default function HomeServices() {
                   {b.more && (
                     <Link href={b.more.href} className="fy-block__more fy-link">
                       {b.more.label}
+                    </Link>
+                  )}
+                  {b.extra && (
+                    <Link href={b.extra.href} className="fy-block__more fy-link" style={{ marginLeft: 24 }}>
+                      {b.extra.label}
                     </Link>
                   )}
                 </div>

@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/seo-saarland`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/seo-agentur-saarland`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/local-seo-saarland`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${baseUrl}/geo-agentur-saarland`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/google-ads-saarland`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/website-erstellen-lassen`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/landingpage-erstellen-lassen`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },

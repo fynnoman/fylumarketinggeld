@@ -129,13 +129,13 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": ["ProfessionalService", "LocalBusiness", "WebDesignCompany"],
+              "@type": ["ProfessionalService", "Organization"],
               "@id": "https://www.fylumarketing.de/#organization",
-              name: "Fylu Marketing | Webdesign, SEO & Software aus dem Saarland",
-              alternateName: "Fylu",
-              legalName: "Fylu Marketing | Fynn Schulz",
+              name: "Fylu Marketing",
+              alternateName: ["Fylu", "fylumarketing"],
+              legalName: "Fylu Marketing, Inhaber Fynn Schulz",
               description:
-                "Fylu Marketing ist eine Agentur aus dem Saarland für Website, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren: im Saarland, in Saarbrücken, Saarlouis, Neunkirchen, Homburg, Merzig, Völklingen, St. Ingbert, Dillingen und deutschlandweit.",
+                "Fylu Marketing ist eine Agentur aus dem Saarland für Website, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren: im ganzen Saarland und deutschlandweit. Marke, Website, SEO, GEO für AI-Suchsysteme, Google Ads und Software laufen bei Fylu Marketing als ein zusammenhängendes System mit einem festen Ansprechpartner.",
               url: "https://www.fylumarketing.de",
               logo: {
                 "@type": "ImageObject",
@@ -176,7 +176,7 @@ export default function RootLayout({
                   "@type": "Place",
                   address: {
                     "@type": "PostalAddress",
-                    addressLocality: "Saarlouis",
+                    addressLocality: "Bous",
                     addressRegion: "Saarland",
                     addressCountry: "DE",
                   },
@@ -189,18 +189,28 @@ export default function RootLayout({
               },
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "Saarlouis",
-                addressLocality: "Saarlouis",
-                postalCode: "66740",
+                streetAddress: "Heiligenbornstr. 7",
+                addressLocality: "Bous",
+                postalCode: "66359",
                 addressRegion: "Saarland",
                 addressCountry: "DE",
               },
               geo: {
                 "@type": "GeoCoordinates",
-                latitude: 49.3133,
-                longitude: 6.7525,
+                latitude: 49.2776,
+                longitude: 6.7975,
               },
-              hasMap: "https://www.google.com/maps/place/Saarlouis",
+              hasMap: "https://www.google.com/maps/search/?api=1&query=Heiligenbornstr.+7,+66359+Bous",
+              contactPoint: [
+                {
+                  "@type": "ContactPoint",
+                  contactType: "customer service",
+                  telephone: "+4915168488999",
+                  email: "kontakt@fylumarketing.de",
+                  availableLanguage: ["de"],
+                  areaServed: "DE",
+                },
+              ],
               openingHoursSpecification: [
                 {
                   "@type": "OpeningHoursSpecification",
@@ -222,6 +232,8 @@ export default function RootLayout({
                 "Website Erstellung",
                 "Google Business Optimierung",
                 "Local SEO",
+                "Generative Engine Optimization (GEO)",
+                "Branding und Corporate Design",
                 "Conversion-Optimierung",
                 "Webhosting",
                 "Softwareentwicklung",
@@ -260,8 +272,8 @@ export default function RootLayout({
                 "@type": "GeoCircle",
                 geoMidpoint: {
                   "@type": "GeoCoordinates",
-                  latitude: 49.3133,
-                  longitude: 6.7525,
+                  latitude: 49.3,
+                  longitude: 6.95,
                 },
                 geoRadius: "60000",
               },
@@ -272,6 +284,13 @@ export default function RootLayout({
                 "Local SEO",
                 "Google Ads",
                 "Google Business Profile",
+                "Generative Engine Optimization (GEO)",
+                "Answer Engine Optimization (AEO)",
+                "Sichtbarkeit in ChatGPT, Perplexity und Google AI Overviews",
+                "Strukturierte Daten (Schema.org)",
+                "Branding",
+                "Corporate Design",
+                "Positionierung",
                 "Website erstellen lassen",
                 "Conversion-Optimierung",
                 "Core Web Vitals",
@@ -348,6 +367,23 @@ export default function RootLayout({
                     "@type": "Offer",
                     itemOffered: {
                       "@type": "Service",
+                      "@id": "https://www.fylumarketing.de/#service-geo",
+                      name: "GEO: Sichtbarkeit in AI-Suchsystemen",
+                      description:
+                        "Generative Engine Optimization für ChatGPT, Perplexity, Claude, Microsoft Copilot und Google AI Overviews: zitierfähige Inhalte, strukturierte Daten, saubere Entitätssignale und technischer Zugang für AI-Crawler.",
+                      serviceType: "Generative Engine Optimization",
+                      provider: { "@id": "https://www.fylumarketing.de/#organization" },
+                      areaServed: [
+                        { "@type": "State", name: "Saarland" },
+                        { "@type": "Country", name: "Deutschland" },
+                      ],
+                      url: "https://www.fylumarketing.de/geo-agentur-saarland",
+                    },
+                  },
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
                       "@id": "https://www.fylumarketing.de/#service-google-ads",
                       name: "Google Ads & Conversion-Tracking",
                       description:
@@ -380,7 +416,7 @@ export default function RootLayout({
                   },
                 ],
               },
-              slogan: "Website, SEO und Software aus dem Saarland, für Unternehmen jeder Phase.",
+              slogan: "Wir bauen Marken, die wachsen.",
               ...(aggregateRating
                 ? {
                     aggregateRating: {
@@ -420,14 +456,6 @@ export default function RootLayout({
                 "@type": "BusinessAudience",
                 audienceType:
                   "Unternehmen jeder Phase mit Bedarf an Online-Sichtbarkeit: Handwerk, Dienstleister, Kanzleien, Praxen, Steuerberater, Immobilienmakler, B2B-Mittelstand, Start-ups und etablierte Betriebe.",
-              },
-              potentialAction: {
-                "@type": "SearchAction",
-                target: {
-                  "@type": "EntryPoint",
-                  urlTemplate: "https://www.fylumarketing.de/?s={search_term_string}",
-                },
-                "query-input": "required name=search_term_string",
               },
             }),
           }}

@@ -113,7 +113,7 @@ export default function WebdesignSaarlandPage() {
             url: 'https://www.fylumarketing.de/webdesign-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', addressLocality: 'Saarlouis', addressRegion: 'Saarland', addressCountry: 'DE' },
+            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
             geo: { '@type': 'GeoCoordinates', latitude: 49.3133, longitude: 6.7525 },
             areaServed: [{ '@type': 'State', name: 'Saarland' }, { '@type': 'Country', name: 'Deutschland' }],
             parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },

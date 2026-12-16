@@ -154,9 +154,9 @@ export default async function RegionPage({
             logo: "https://www.fylumarketing.de/logo-fylu.webp",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Saarlouis",
-              addressLocality: "Saarlouis",
-              postalCode: "66740",
+              streetAddress: "Heiligenbornstr. 7",
+              addressLocality: "Bous",
+              postalCode: "66359",
               addressRegion: "Saarland",
               addressCountry: "DE",
             },

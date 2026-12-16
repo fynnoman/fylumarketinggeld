@@ -74,7 +74,7 @@ export default function GoogleAdsSaarlandPage() {
             url: 'https://www.fylumarketing.de/google-ads-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', addressLocality: 'Saarlouis', addressRegion: 'Saarland', addressCountry: 'DE' },
+            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
             parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },
           }),
         }}

@@ -28,6 +28,52 @@ export const metadata: Metadata = {
 export default function ReferenzenPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            '@id': 'https://www.fylumarketing.de/referenzen#webpage',
+            url: 'https://www.fylumarketing.de/referenzen',
+            name: 'Referenzen von Fylu Marketing',
+            inLanguage: 'de-DE',
+            isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
+            about: { '@id': 'https://www.fylumarketing.de/#organization' },
+            breadcrumb: {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://www.fylumarketing.de' },
+                { '@type': 'ListItem', position: 2, name: 'Referenzen', item: 'https://www.fylumarketing.de/referenzen' },
+              ],
+            },
+            mainEntity: {
+              '@type': 'ItemList',
+              numberOfItems: references.length,
+              itemListElement: references.map((r, i) => ({
+                '@type': 'ListItem',
+                position: i + 1,
+                item: {
+                  '@type': 'CreativeWork',
+                  name: `Website für ${r.client}`,
+                  headline: r.title,
+                  ...(r.story ? { abstract: r.story } : {}),
+                  url: r.url,
+                  image: `https://www.fylumarketing.de${r.images[0]?.src ?? ''}`,
+                  keywords: (r.services ?? []).join(', '),
+                  creator: { '@id': 'https://www.fylumarketing.de/#organization' },
+                  about: {
+                    '@type': 'Organization',
+                    name: r.client,
+                    url: r.url,
+                    description: `${r.industry}, ${r.location}`,
+                  },
+                },
+              })),
+            },
+          }),
+        }}
+      />
       <Navbar />
       <main className="bg-[var(--background-warm)]">
         <section className="relative overflow-hidden">

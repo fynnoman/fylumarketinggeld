@@ -28,6 +28,10 @@ const faqs = [
     q: 'Wie messen wir Erfolg?',
     a: 'Google Search Console und Analytics sind ab Tag eins verbunden. Sie sehen, für welche Begriffe Sie ranken, wie sich Ihre Position verändert und wieviele Anfragen entstehen. Reporting kommt monatlich in klarer Sprache.',
   },
+  {
+    q: 'Was ist GEO und wie hängt es mit SEO zusammen?',
+    a: 'GEO steht für Generative Engine Optimization, die Optimierung für KI-Suchsysteme wie ChatGPT, Perplexity, Claude, Microsoft Copilot und Google AI Overviews. Sie baut auf denselben Grundlagen auf wie SEO und ergänzt sie um zitierfähige Inhalte, strukturierte Daten und eine eindeutig beschriebene Unternehmensidentität. Mehr dazu auf unserer Seite GEO Agentur Saarland.',
+  },
 ];
 
 const modules = [
@@ -80,7 +84,7 @@ export default function SeoSaarlandPage() {
             url: 'https://www.fylumarketing.de/seo-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
-            address: { '@type': 'PostalAddress', addressLocality: 'Saarlouis', addressRegion: 'Saarland', addressCountry: 'DE' },
+            address: { '@type': 'PostalAddress', streetAddress: 'Heiligenbornstr. 7', postalCode: '66359', addressLocality: 'Bous', addressRegion: 'Saarland', addressCountry: 'DE' },
             parentOrganization: { '@id': 'https://www.fylumarketing.de/#organization' },
           }),
         }}
@@ -373,6 +377,12 @@ export default function SeoSaarlandPage() {
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-[15px] font-semibold text-[var(--ink)] bg-white border border-stone-200 hover:border-stone-300 transition-all duration-300"
               >
                 <span>Zur Webdesign-Übersicht</span>
+              </Link>
+              <Link
+                href="/geo-agentur-saarland"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-[15px] font-semibold text-[var(--ink)] bg-white border border-stone-200 hover:border-stone-300 transition-all duration-300"
+              >
+                <span>GEO für KI-Suche</span>
               </Link>
             </div>
           </FadeInSection>

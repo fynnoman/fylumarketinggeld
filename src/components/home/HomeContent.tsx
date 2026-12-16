@@ -1,3 +1,4 @@
+import { company, companyFacts } from '@/lib/company';
 import { homeFaqs } from '@/lib/home-faqs';
 import { testimonials } from '@/lib/testimonials';
 
@@ -38,6 +39,28 @@ export function HomeQuotes() {
             </figure>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ---------------- In Kürze ---------------- */
+export function HomeFacts() {
+  return (
+    <section id="in-kuerze" className="ap-section scroll-mt-16" aria-labelledby="ap-facts-title">
+      <div className="ap-container ap-facts2">
+        <div data-reveal>
+          <h2 id="ap-facts-title">Fylu Marketing in Kürze.</h2>
+          <p data-speakable>{company.summary}</p>
+        </div>
+        <dl data-reveal style={d(1)}>
+          {companyFacts.map((f) => (
+            <div key={f.label}>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

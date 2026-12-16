@@ -8,7 +8,7 @@ import HomeServices from '@/components/home/HomeServices';
 import HomeWork from '@/components/home/HomeWork';
 import HomeSteps from '@/components/home/HomeSteps';
 import RevealInit from '@/components/home/RevealInit';
-import { HomeQuotes, HomeFaq } from '@/components/home/HomeContent';
+import { HomeQuotes, HomeFacts, HomeFaq } from '@/components/home/HomeContent';
 import { HomeCta, HomeFooter, RevealInitAp } from '@/components/home/HomeInteractive';
 import { homeFaqs } from '@/lib/home-faqs';
 import { testimonials } from '@/lib/testimonials';
@@ -50,6 +50,8 @@ export default function Home() {
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             about: { '@id': 'https://www.fylumarketing.de/#organization' },
+            author: { '@id': 'https://www.fylumarketing.de/#fynn-schulz' },
+            dateModified: '2026-12-16',
             primaryImageOfPage: {
               '@type': 'ImageObject',
               url: 'https://www.fylumarketing.de/herob.png',
@@ -58,13 +60,15 @@ export default function Home() {
             },
             speakable: {
               '@type': 'SpeakableSpecification',
-              cssSelector: ['h1', '[data-speakable]', '#faq-heading', '[id^="faq-panel-"]'],
+              cssSelector: ['h1', '[data-speakable]', '#ap-facts-title', '#faq-heading', '[id^="faq-panel-"]'],
             },
             significantLink: [
               'https://www.fylumarketing.de/webdesign-saarland',
               'https://www.fylumarketing.de/seo-saarland',
               'https://www.fylumarketing.de/google-ads-saarland',
               'https://www.fylumarketing.de/software-saarland',
+              'https://www.fylumarketing.de/geo-agentur-saarland',
+              'https://www.fylumarketing.de/referenzen',
               'https://www.fylumarketing.de/buchen',
             ],
           }),
@@ -116,6 +120,7 @@ export default function Home() {
       <div className="ap">
         <HomeQuotes />
         <HomeSteps />
+        <HomeFacts />
         <HomeFaq />
         <HomeCta />
         <HomeFooter />

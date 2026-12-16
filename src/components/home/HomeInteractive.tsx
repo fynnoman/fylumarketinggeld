@@ -95,6 +95,12 @@ export function HomeFooter() {
                 <Link href="/seo-saarland">SEO</Link>
               </li>
               <li>
+                <Link href="/geo-agentur-saarland">GEO für KI-Suche</Link>
+              </li>
+              <li>
+                <Link href="/local-seo-saarland">Local SEO</Link>
+              </li>
+              <li>
                 <Link href="/google-ads-saarland">Google Ads</Link>
               </li>
               <li>

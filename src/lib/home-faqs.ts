@@ -25,4 +25,20 @@ export const homeFaqs: FAQ[] = [
     q: 'Wann kann ein Vorgespräch stattfinden?',
     a: 'Fünfzehn bis dreißig Minuten, telefonisch oder per Video. Wir hören zu, ordnen ein, geben eine ehrliche Einschätzung. Passt es, folgt zeitnah ein konkretes Angebot.',
   },
+  {
+    q: 'Wo sitzt Fylu Marketing?',
+    a: 'Fylu Marketing sitzt im Saarland und arbeitet für Unternehmen im ganzen Saarland, von Saarbrücken über Merzig bis Homburg, und für Unternehmen in ganz Deutschland. Die Zusammenarbeit läuft persönlich, telefonisch oder per Video.',
+  },
+  {
+    q: 'Was kostet eine Website bei Fylu Marketing?',
+    a: 'Es gibt keine Festpreise von der Stange. Jedes Projekt wird nach Umfang und Ziel kalkuliert und nach dem kostenlosen Vorgespräch schriftlich angeboten. Eine monatliche Grundgebühr gibt es nicht; laufende Betreuung buchen Sie nur, wenn Sie sie brauchen.',
+  },
+  {
+    q: 'Was ist GEO und warum ist es wichtig?',
+    a: 'GEO steht für Generative Engine Optimization. Gemeint ist die Optimierung für KI-Suchsysteme wie ChatGPT, Perplexity, Claude, Microsoft Copilot und Google AI Overviews, damit ein Unternehmen in deren Antworten genannt und als Quelle verlinkt wird. Immer mehr Menschen fragen solche Systeme nach Empfehlungen, bevor sie einen Anbieter kontaktieren.',
+  },
+  {
+    q: 'Kann ich meine Website nach dem Launch selbst pflegen?',
+    a: 'Ja. Auf Wunsch bekommen Sie einen Admin-Zugang, mit dem Sie Inhalte selbst ändern. Gehostet wird auf Servern in Deutschland, mit Backups, SSL und Monitoring. Impressum, Datenschutz und Cookie-Consent werden beim Launch sauber aufgesetzt.',
+  },
 ];
