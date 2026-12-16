@@ -1,17 +1,15 @@
 import './home.css';
+import './home-ap.css';
 import HomeHero from '@/components/home/HomeHero';
 import HomeIntro from '@/components/home/HomeIntro';
-import HomeTryout from '@/components/home/HomeTryout';
 import HomeOpen from '@/components/home/HomeOpen';
+import HomeTryout from '@/components/home/HomeTryout';
 import HomeStrip from '@/components/home/HomeStrip';
 import HomeServices from '@/components/home/HomeServices';
 import HomeWork from '@/components/home/HomeWork';
-import HomeQuote from '@/components/home/HomeQuote';
-import HomeProcess from '@/components/home/HomeProcess';
-import HomeFaq from '@/components/home/HomeFaq';
-import HomeContact from '@/components/home/HomeContact';
-import HomeFooter from '@/components/home/HomeFooter';
 import RevealInit from '@/components/home/RevealInit';
+import { HomeQuotes, HomeSteps, HomeFaq } from '@/components/home/HomeContent';
+import { HomeCta, HomeFooter, RevealInitAp } from '@/components/home/HomeInteractive';
 import { homeFaqs } from '@/lib/home-faqs';
 import { testimonials } from '@/lib/testimonials';
 
@@ -116,12 +114,15 @@ export default function Home() {
       <HomeStrip />
       <HomeServices />
       <HomeWork />
-      <HomeQuote />
-      <HomeProcess />
-      <HomeFaq />
-      <HomeContact />
-      <HomeFooter />
+      <div className="ap">
+        <HomeQuotes />
+        <HomeSteps />
+        <HomeFaq />
+        <HomeCta />
+        <HomeFooter />
+      </div>
       <RevealInit />
+      <RevealInitAp />
     </main>
   );
 }
