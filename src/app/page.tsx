@@ -2,7 +2,6 @@ import './home.css';
 import './home-ap.css';
 import HomeHero from '@/components/home/HomeHero';
 import HomeIntro from '@/components/home/HomeIntro';
-import HomeOpen from '@/components/home/HomeOpen';
 import HomeTryout from '@/components/home/HomeTryout';
 import HomeStrip from '@/components/home/HomeStrip';
 import HomeServices from '@/components/home/HomeServices';
@@ -109,7 +108,6 @@ export default function Home() {
       )}
       <HomeHero />
       <HomeIntro />
-      <HomeOpen />
       <HomeTryout />
       <HomeStrip />
       <HomeServices />

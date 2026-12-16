@@ -28,7 +28,7 @@ function Stars() {
 export function HomeQuotes() {
   if (testimonials.length === 0) return null;
   return (
-    <section className="ap-section" aria-labelledby="ap-quotes-title">
+    <section className="ap-section ap-section--gray" aria-labelledby="ap-quotes-title">
       <div className="ap-container">
         <div className="ap-head" data-reveal>
           <h2 id="ap-quotes-title">Was Kunden sagen.</h2>
@@ -82,7 +82,7 @@ const steps = [
 
 export function HomeSteps() {
   return (
-    <section id="ablauf" className="ap-section ap-section--gray scroll-mt-16" aria-labelledby="ap-steps-title">
+    <section id="ablauf" className="ap-section scroll-mt-16" aria-labelledby="ap-steps-title">
       <div className="ap-container">
         <div className="ap-head" data-reveal>
           <h2 id="ap-steps-title">So läuft ein Projekt.</h2>
@@ -110,10 +110,11 @@ export function HomeSteps() {
 /* ---------------- FAQ ---------------- */
 export function HomeFaq() {
   return (
-    <section id="fragen" className="ap-section scroll-mt-16" aria-labelledby="faq-heading">
-      <div className="ap-container">
+    <section id="fragen" className="ap-section ap-section--gray scroll-mt-16" aria-labelledby="faq-heading">
+      <div className="ap-container ap-split">
         <div className="ap-head" data-reveal>
           <h2 id="faq-heading">Häufige Fragen.</h2>
+          <p>Was Unternehmen vor dem ersten Gespräch am häufigsten wissen möchten.</p>
         </div>
         <div className="ap-faq">
           {homeFaqs.map((f, i) => (
