@@ -30,9 +30,9 @@ export const metadata: Metadata = {
     template: "%s | Fylu Marketing",
   },
   description:
-    "Fylu Marketing aus Saarlouis: Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Softwareentwicklung. Für Unternehmen jeder Phase im Saarland und deutschlandweit.",
+    "Fylu Marketing aus dem Saarland: Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Softwareentwicklung. Für Unternehmen jeder Phase im Saarland und deutschlandweit.",
   authors: [{ name: "Fynn Schulz", url: "https://www.fylumarketing.de" }],
-  creator: "Fylu Marketing Saarlouis",
+  creator: "Fylu Marketing Saarland",
   publisher: "Fylu Marketing",
   metadataBase: new URL("https://www.fylumarketing.de"),
   alternates: {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Website erstellen lassen · Webdesign & SEO Agentur Saarland | Fylu Marketing",
     description:
-      "Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Software aus Saarlouis. Für Unternehmen jeder Phase, von der ersten Präsenz bis zur Skalierung.",
+      "Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Software aus dem Saarland. Für Unternehmen jeder Phase, von der ersten Präsenz bis zur Skalierung.",
     url: "https://www.fylumarketing.de",
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "Fylu Marketing, Webdesign und SEO aus Saarlouis",
+        alt: "Fylu Marketing, Webdesign und SEO aus dem Saarland",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Website erstellen lassen · Webdesign & SEO Agentur Saarland | Fylu Marketing",
     description:
-      "Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Software aus Saarlouis. Für Unternehmen jeder Phase.",
+      "Website erstellen lassen, Webdesign, SEO Agentur, Google Ads und Software aus dem Saarland. Für Unternehmen jeder Phase.",
     images: ["/herob.png"],
   },
   keywords: [
@@ -72,7 +72,6 @@ export const metadata: Metadata = {
     "SEO Agentur Saarland",
     "Webdesign Saarland",
     "Webdesigner Saarland",
-    "Webdesign Saarlouis",
     "Webdesign Saarbrücken",
     "Webdesign Merzig",
     "Webdesign Dillingen",
@@ -136,7 +135,7 @@ export default function RootLayout({
               alternateName: "Fylu",
               legalName: "Fylu Marketing | Fynn Schulz",
               description:
-                "Fylu Marketing ist eine Agentur aus Saarlouis für Website, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren: im Saarland, in Saarbrücken, Saarlouis, Neunkirchen, Homburg, Merzig, Völklingen, St. Ingbert, Dillingen und deutschlandweit.",
+                "Fylu Marketing ist eine Agentur aus dem Saarland für Website, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren: im Saarland, in Saarbrücken, Saarlouis, Neunkirchen, Homburg, Merzig, Völklingen, St. Ingbert, Dillingen und deutschlandweit.",
               url: "https://www.fylumarketing.de",
               logo: {
                 "@type": "ImageObject",
@@ -155,7 +154,7 @@ export default function RootLayout({
                 jobTitle: "Gründer & Ansprechpartner",
                 worksFor: { "@id": "https://www.fylumarketing.de/#organization" },
                 description:
-                  "Gründer und Ansprechpartner von Fylu Marketing in Saarlouis. Verantwortet Website, SEO, Google Ads und Softwareentwicklung für Unternehmen jeder Phase, vom ersten Auftritt bis zur Skalierung.",
+                  "Gründer und Ansprechpartner von Fylu Marketing im Saarland. Verantwortet Website, SEO, Google Ads und Softwareentwicklung für Unternehmen jeder Phase, vom ersten Auftritt bis zur Skalierung.",
                 knowsAbout: [
                   "Webdesign",
                   "Conversion-Analyse",
@@ -269,7 +268,6 @@ export default function RootLayout({
               knowsAbout: [
                 "Webdesign Saarland",
                 "Webdesign Saarbrücken",
-                "Webdesign Saarlouis",
                 "SEO Optimierung",
                 "Local SEO",
                 "Google Ads",
@@ -407,7 +405,7 @@ export default function RootLayout({
               url: "https://www.fylumarketing.de",
               name: "Fylu Marketing · Webdesign, SEO & Software Saarland",
               description:
-                "Website, SEO, Google Ads und Software aus Saarlouis. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.",
+                "Website, SEO, Google Ads und Software aus dem Saarland. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.",
               publisher: { "@id": "https://www.fylumarketing.de/#organization" },
               inLanguage: "de-DE",
               about: [

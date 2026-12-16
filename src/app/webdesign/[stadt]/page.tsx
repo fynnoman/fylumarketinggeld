@@ -80,7 +80,7 @@ export async function generateMetadata({
     ? `Webdesigner ${region.city} · Entwurf in 24h · Fylu`
     : `Webdesign ${region.city} | Fylu Webdesigner Saarland`;
   const description = isTop
-    ? `Webdesigner für ${region.city}: schnelle, mobile Websites mit lokalem SEO. Kostenloser Entwurf in 24h, persönliche Betreuung aus Saarlouis.`
+    ? `Webdesigner für ${region.city}: schnelle, mobile Websites mit lokalem SEO. Kostenloser Entwurf in 24h, persönliche Betreuung aus dem Saarland.`
     : `Webdesign aus dem Saarland für ${region.city}. Kostenloser Entwurf in 24 Stunden.`;
   return {
     title,
@@ -146,7 +146,7 @@ export default async function RegionPage({
             "@type": "LocalBusiness",
             "@id": `${url}#localbusiness`,
             name: `Fylu | Webdesign ${region.city}`,
-            description: `Webdesign-Agentur aus Saarlouis im Saarland für Unternehmen in ${region.city}. Professionelle Websites, lokale SEO und Google Ads.`,
+            description: `Webdesign-Agentur aus dem Saarland für Unternehmen in ${region.city}. Professionelle Websites, lokale SEO und Google Ads.`,
             url,
             telephone: "+4915168488999",
             email: "kontakt@fylumarketing.de",
@@ -245,7 +245,7 @@ export default async function RegionPage({
             "@id": `${url}#webpage`,
             url,
             name: `Webdesign ${region.city} · Fylu Marketing`,
-            description: `Moderne Websites für Unternehmen in ${region.city}. Aus Saarlouis, mit lokaler SEO und persönlicher Betreuung.`,
+            description: `Moderne Websites für Unternehmen in ${region.city}. Aus dem Saarland, mit lokaler SEO und persönlicher Betreuung.`,
             inLanguage: "de-DE",
             isPartOf: { "@id": `${SITE}/#website` },
             about: { "@type": "Thing", name: `Webdesign ${region.city}` },

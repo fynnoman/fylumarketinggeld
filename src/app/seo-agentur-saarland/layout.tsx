@@ -5,13 +5,12 @@ const URL = `${SITE}/seo-agentur-saarland`;
 
 export const metadata: Metadata = {
   title:
-    "SEO Agentur Saarland · Suchmaschinenoptimierung aus Saarlouis | Fylu Marketing",
+    "SEO Agentur Saarland · Suchmaschinenoptimierung aus dem Saarland | Fylu Marketing",
   description:
-    "SEO Agentur aus Saarlouis für Unternehmen im Saarland und deutschlandweit. Technische Foundation, Content-Aufbau, Local SEO und laufende Betreuung. Transparente Konditionen, kein Vertrieb aus der Hotline.",
+    "SEO Agentur für Unternehmen im Saarland und deutschlandweit. Technische Foundation, Content-Aufbau, Local SEO und laufende Betreuung. Transparente Konditionen, kein Vertrieb aus der Hotline.",
   keywords: [
     "SEO Agentur",
     "SEO Agentur Saarland",
-    "SEO Agentur Saarlouis",
     "SEO Agentur Saarbrücken",
     "SEO Firma Saarland",
     "SEO Beratung Saarland",
@@ -26,9 +25,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "SEO Agentur Saarland · Suchmaschinenoptimierung aus Saarlouis | Fylu Marketing",
+      "SEO Agentur Saarland · Suchmaschinenoptimierung aus dem Saarland | Fylu Marketing",
     description:
-      "SEO Agentur aus Saarlouis: Foundation, Content, Local SEO und laufende Betreuung für Unternehmen im Saarland und deutschlandweit.",
+      "SEO Agentur aus dem Saarland: Foundation, Content, Local SEO und laufende Betreuung für Unternehmen im Saarland und deutschlandweit.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -38,7 +37,7 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "SEO Agentur Saarland · Fylu Marketing aus Saarlouis",
+        alt: "SEO Agentur Saarland · Fylu Marketing aus dem Saarland",
       },
     ],
   },
@@ -46,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SEO Agentur Saarland · Fylu Marketing",
     description:
-      "Suchmaschinenoptimierung aus Saarlouis. Foundation, Content, Local SEO und laufende Betreuung.",
+      "Suchmaschinenoptimierung aus dem Saarland. Foundation, Content, Local SEO und laufende Betreuung.",
     images: ["/herob.png"],
   },
 };
@@ -63,7 +62,7 @@ const serviceSchema = {
   ],
   serviceType: "Suchmaschinenoptimierung",
   description:
-    "Fylu Marketing ist eine SEO Agentur aus Saarlouis. Technische Foundation, Content-Cluster, Local-Signale und laufende Betreuung. Auch für AI-Suchsysteme (GEO) vorbereitet.",
+    "Fylu Marketing ist eine SEO Agentur aus dem Saarland. Technische Foundation, Content-Cluster, Local-Signale und laufende Betreuung. Auch für AI-Suchsysteme (GEO) vorbereitet.",
   provider: { "@id": `${SITE}/#organization` },
   areaServed: [
     { "@type": "State", name: "Saarland" },

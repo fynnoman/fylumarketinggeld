@@ -12,7 +12,7 @@ export default function HomeIntro() {
           </h2>
         </div>
         <div className="fy-tile fy-tile--b" data-reveal style={{ ['--d' as string]: 1 }}>
-          <p>Saarlouis</p>
+          <p>Saarland</p>
         </div>
         <figure className="fy-tile fy-tile--c" data-reveal style={{ ['--d' as string]: 2 }}>
           <Image

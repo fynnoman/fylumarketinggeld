@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: 'Was ist Local SEO?',
-    a: 'Local SEO schärft Ihre Präsenz für lokale Suchbegriffe wie „Kanzlei Saarbrücken" oder „Handwerker Saarlouis". Kernstück ist das Google-Unternehmensprofil, ergänzt durch strukturierte Daten, konsistente NAP-Angaben und lokale Signale in Ihrer Website.',
+    a: 'Local SEO schärft Ihre Präsenz für lokale Suchbegriffe wie „Kanzlei Saarbrücken" oder „Handwerker Homburg". Kernstück ist das Google-Unternehmensprofil, ergänzt durch strukturierte Daten, konsistente NAP-Angaben und lokale Signale in Ihrer Website.',
   },
   {
     q: 'Was ist der Unterschied zwischen SEO und Google Ads?',
@@ -76,7 +76,7 @@ export default function SeoSaarlandPage() {
             '@context': 'https://schema.org',
             '@type': 'LocalBusiness',
             name: 'Fylu Marketing · SEO Saarland',
-            description: 'SEO aus Saarlouis. Foundation, Google Business und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
+            description: 'SEO aus dem Saarland. Foundation, Google Business und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
             url: 'https://www.fylumarketing.de/seo-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
@@ -94,7 +94,7 @@ export default function SeoSaarlandPage() {
             '@id': 'https://www.fylumarketing.de/seo-saarland#service',
             name: 'SEO Saarland',
             description:
-              'SEO-Foundation, laufende Betreuung, aktiver Content-Aufbau und Local SEO aus Saarlouis. Auch für AI-Suchsysteme (Google AI Overviews, ChatGPT Search, Perplexity) optimiert.',
+              'SEO-Foundation, laufende Betreuung, aktiver Content-Aufbau und Local SEO aus dem Saarland. Auch für AI-Suchsysteme (Google AI Overviews, ChatGPT Search, Perplexity) optimiert.',
             serviceType: 'Suchmaschinenoptimierung',
             url: 'https://www.fylumarketing.de/seo-saarland',
             provider: { '@id': 'https://www.fylumarketing.de/#organization' },
@@ -120,7 +120,7 @@ export default function SeoSaarlandPage() {
             url: 'https://www.fylumarketing.de/seo-saarland',
             name: 'SEO Saarland · Fylu Marketing',
             description:
-              'SEO aus Saarlouis. Foundation, Betreuung und Content-Aufbau, auch für AI-Suchsysteme.',
+              'SEO aus dem Saarland. Foundation, Betreuung und Content-Aufbau, auch für AI-Suchsysteme.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             mainEntity: { '@id': 'https://www.fylumarketing.de/seo-saarland#service' },
@@ -197,7 +197,7 @@ export default function SeoSaarlandPage() {
             <p data-speakable className="mt-8 text-lg md:text-[1.1rem] text-stone-600 leading-relaxed max-w-2xl">
               Sichtbarkeit für Suchbegriffe, die Ihre Kunden tatsächlich
               eingeben. Technische Foundation, Content-Aufbau und laufende
-              Betreuung aus Saarlouis, als eigenständiges Modul oder als
+              Betreuung aus dem Saarland, als eigenständiges Modul oder als
               Ergänzung zu Ihrem Fylu-Auftritt.
             </p>
           </FadeInSection>
@@ -242,7 +242,7 @@ export default function SeoSaarlandPage() {
             <div className="prose prose-lg prose-stone max-w-none mt-10">
               <p className="text-stone-700 text-[1.05rem] md:text-[1.1rem] leading-[1.7]">
                 Kunden suchen bei Google nach „Kanzlei Saarbrücken", „Meisterbetrieb
-                Saarlouis" oder „Restaurant Merzig". Wer auf Seite eins steht, wird
+                Homburg" oder „Restaurant Merzig". Wer auf Seite eins steht, wird
                 gefunden. Wer nicht, existiert für die Suche praktisch nicht.
               </p>
               <p className="text-stone-700 text-[1.05rem] md:text-[1.1rem] leading-[1.7] mt-6">

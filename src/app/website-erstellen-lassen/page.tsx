@@ -78,7 +78,7 @@ export default function WebsiteErstellenLassenPage() {
 						url: 'https://www.fylumarketing.de/website-erstellen-lassen',
 						name: 'Website erstellen lassen · Fylu Marketing',
 						description:
-							'Website erstellen lassen bei Fylu Marketing aus Saarlouis. Individuell konzipiert, technisch sauber, auf Conversion ausgelegt.',
+							'Website erstellen lassen bei Fylu Marketing aus dem Saarland. Individuell konzipiert, technisch sauber, auf Conversion ausgelegt.',
 						inLanguage: 'de-DE',
 						isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
 						mainEntity: { '@id': 'https://www.fylumarketing.de/website-erstellen-lassen#service' },
@@ -138,7 +138,7 @@ export default function WebsiteErstellenLassenPage() {
 					<FadeInSection delay={0.16}>
 						<p className="mt-8 text-lg md:text-[1.1rem] text-stone-600 leading-relaxed max-w-3xl">
 							Fylu Marketing baut Websites, die aus Besuchern Kunden machen. Vom ersten Auftritt bis zur skalierbaren Marke. Als{' '}
-							<Link href="/webdesign-saarland" className="text-cyan-700 font-medium hover:underline underline-offset-4">Agentur aus Saarlouis</Link>{' '}
+							<Link href="/webdesign-saarland" className="text-cyan-700 font-medium hover:underline underline-offset-4">Agentur aus dem Saarland</Link>{' '}
 							arbeiten wir mit Selbstständigen,{' '}
 							<Link href="/webdesign-handwerk" className="text-cyan-700 font-medium hover:underline underline-offset-4">Handwerkern</Link>, Kanzleien, Praxen und Dienstleistern, die ihre Online-Präsenz messbar besser aufstellen wollen.
 						</p>

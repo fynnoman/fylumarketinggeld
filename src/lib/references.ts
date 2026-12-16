@@ -94,7 +94,7 @@ export const references: Reference[] = [
     owner: 'Milana Kollmann',
     images: [{ src: '/milana.jpeg', mode: 'photo' }],
     industry: 'Zahnärztliche Abrechnung',
-    location: 'Saarlouis',
+    location: 'Saarland',
     title: 'Von der Idee zur eigenen Marke in der zahnärztlichen Abrechnung.',
     story:
       'Milana wollte sich eigenständig als Expertin für zahnärztliche Abrechnung aufstellen. Fylu Marketing hat die Gründung von vorne bis hinten begleitet: Name, Logo, Website, Google Unternehmensprofil, SEO und GEO sowie eine eigene Fotoproduktion mit Fotografen. Bei jeder Entscheidung bekam Milana eine kuratierte Auswahl, so dass die Marke gemeinsam entstanden ist und wirklich ihre eigene ist.',
@@ -128,7 +128,7 @@ export const references: Reference[] = [
     owner: 'Karsten Becker',
     images: [{ src: '/PB.jpg', mode: 'photo' }],
     industry: 'Fahrzeugaufbereitung & Keramikversiegelung',
-    location: 'Saarlouis · Saarland · Luxemburg',
+    location: 'Saarland · Luxemburg',
     title: 'Über 25 Jahre Handwerk, endlich sichtbar.',
     story:
       'Seit 1997 auf Premium-Fahrzeugaufbereitung spezialisiert, die alte Website hat davon nichts erzählt. Neuer Auftritt mit prominenten Trust-Signalen (4,92/5 · 648 ProvenExpert · 184 Google), klarer Anfrage-Strecke und ruhiger Bildsprache. Von der Fachwerkstatt zur festen Adresse für Sportwagen und Oldtimer.',
@@ -157,10 +157,10 @@ export const references: Reference[] = [
     owner: 'Eric Staudt',
     images: [{ src: '/staudt-hero.png', mode: 'screenshot' }],
     industry: 'KFZ-Meisterwerkstatt',
-    location: 'Saarlouis',
+    location: 'Saarland',
     title: 'Neuer Webauftritt für eine Meisterwerkstatt mit klarer Haltung.',
     story:
-      'Fahrzeugtechnik Staudt ist ein inhabergeführter Meisterbetrieb in Saarlouis mit persönlichem Service und sehr direkter Arbeitsweise. Für den digitalen Auftritt entstand eine Website, die genau diesen Charakter trägt: ruhiges, dunkles Design, klare Struktur und eine Live-Anmutung, die zur Werkstatt passt. Statt austauschbarem Werkstatt-Stock ein Auftritt, der Vertrauen und Handwerk sofort transportiert.',
+      'Fahrzeugtechnik Staudt ist ein inhabergeführter Meisterbetrieb im Saarland mit persönlichem Service und sehr direkter Arbeitsweise. Für den digitalen Auftritt entstand eine Website, die genau diesen Charakter trägt: ruhiges, dunkles Design, klare Struktur und eine Live-Anmutung, die zur Werkstatt passt. Statt austauschbarem Werkstatt-Stock ein Auftritt, der Vertrauen und Handwerk sofort transportiert.',
     services: ['Website', 'Design', 'Terminstrecke'],
     url: 'https://www.fzgtechstaudt.de',
     urlLabel: 'fzgtechstaudt.de',

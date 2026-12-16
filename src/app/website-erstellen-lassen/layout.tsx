@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title:
       "Website erstellen lassen · Homepage & Webseite vom Profi | Fylu Marketing",
     description:
-      "Website, Homepage oder Webseite vom Profi aus Saarlouis. Individuell entwickelt, mobiloptimiert, für Google und AI-Suchsysteme vorbereitet.",
+      "Website, Homepage oder Webseite vom Profi aus dem Saarland. Individuell entwickelt, mobiloptimiert, für Google und AI-Suchsysteme vorbereitet.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "Website erstellen lassen | Fylu Marketing aus Saarlouis",
+        alt: "Website erstellen lassen | Fylu Marketing aus dem Saarland",
       },
     ],
   },
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title:
       "Website erstellen lassen · Homepage & Webseite vom Profi | Fylu Marketing",
     description:
-      "Website, Homepage oder Webseite vom Profi aus Saarlouis. Individuell, mobiloptimiert, SEO- und GEO-vorbereitet.",
+      "Website, Homepage oder Webseite vom Profi aus dem Saarland. Individuell, mobiloptimiert, SEO- und GEO-vorbereitet.",
     images: ["/herob.png"],
   },
 };
@@ -108,7 +108,7 @@ const serviceSchema = {
   ],
   serviceType: "Webdesign & Website-Erstellung",
   description:
-    "Individuell entwickelte Websites, Homepages und Firmenauftritte aus Saarlouis. Für Unternehmen jeder Phase, vom ersten Auftritt bis zur Skalierung.",
+    "Individuell entwickelte Websites, Homepages und Firmenauftritte aus dem Saarland. Für Unternehmen jeder Phase, vom ersten Auftritt bis zur Skalierung.",
   provider: { "@id": `${SITE}/#organization` },
   areaServed: [
     { "@type": "State", name: "Saarland" },

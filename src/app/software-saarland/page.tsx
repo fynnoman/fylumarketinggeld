@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: 'Arbeitet ihr nur im Saarland oder auch deutschlandweit?',
-    a: 'Sitz: Saarlouis. Hauptmarkt: Saarland (Saarbrücken, Saarlouis, Neunkirchen, Dillingen, Merzig, Völklingen, St. Ingbert). Wir arbeiten aber regelmäßig deutschland- und EU-weit, und betreuen aktuell einen Kunden in den USA. Remote-Setup ist von Tag 1 sauber aufgesetzt.',
+    a: 'Sitz: Saarland. Hauptmarkt: Saarland (Saarbrücken, Saarlouis, Neunkirchen, Dillingen, Merzig, Völklingen, St. Ingbert). Wir arbeiten aber regelmäßig deutschland- und EU-weit, und betreuen aktuell einen Kunden in den USA. Remote-Setup ist von Tag 1 sauber aufgesetzt.',
   },
   {
     q: 'Wie schnell könnt ihr starten?',
@@ -130,7 +130,7 @@ export default function SoftwareSaarlandPage() {
             serviceType: 'Softwareentwicklung',
             name: 'Softwareentwicklung Saarland',
             description:
-              'Maßgeschneiderte Softwareentwicklung aus Saarlouis: Web-Apps, ERP/CRM, Custom Software, API-Integration, Automatisierung und AI-Integration für Unternehmen im Saarland und deutschlandweit.',
+              'Maßgeschneiderte Softwareentwicklung aus dem Saarland: Web-Apps, ERP/CRM, Custom Software, API-Integration, Automatisierung und AI-Integration für Unternehmen im Saarland und deutschlandweit.',
             url: 'https://www.fylumarketing.de/software-saarland',
             provider: {
               '@type': 'Organization',
@@ -243,7 +243,7 @@ export default function SoftwareSaarlandPage() {
               aufzubauen und zu skalieren. Maßgeschneiderte Software als
               eigenständige Disziplin oder als Ergänzung Ihrer Website: Web-Apps,
               ERP- und CRM-Systeme, interne Tools, API-Integrationen,
-              Automatisierungen und AI-gestützte Vorhaben. Aus Saarlouis, mit einem
+              Automatisierungen und AI-gestützte Vorhaben. Aus dem Saarland, mit einem
               Stack, der auch in fünf Jahren noch wartbar ist. Zurück zu{' '}
               <Link href="/webdesign-saarland" className="text-cyan-700 font-medium hover:underline underline-offset-4">Webdesign Saarland</Link>.
             </p>
@@ -327,7 +327,7 @@ export default function SoftwareSaarlandPage() {
               Klassische IT-Dienstleister im Saarland kommen oft aus der Microsoft-Ecke der 2000er: SAP, Sharepoint, Access-Datenbanken. Funktioniert, aber wirkt veraltet und ist teuer im Betrieb. Auf der anderen Seite gibt es Großstadt-Agenturen aus Berlin oder München mit modernem Stack, aber hohen Tagessätzen und langen Wartezeiten für ein Discovery-Gespräch.
             </p>
             <p>
-              Fylu Marketing sitzt dazwischen: <strong>moderner Tech-Stack</strong> (React, TypeScript, Postgres, Cloud-Native), <strong>regionale Erreichbarkeit</strong> (Saarlouis als Zentrum für Saarbrücken, Merzig, Dillingen, Neunkirchen, Homburg), <strong>faire Konditionen</strong>. Aktuell betreuen wir Software-Kunden vom Saarländer Handwerksbetrieb mit Excel-Problem bis zum SaaS-Startup mit 50.000 Nutzern.
+              Fylu Marketing sitzt dazwischen: <strong>moderner Tech-Stack</strong> (React, TypeScript, Postgres, Cloud-Native), <strong>regionale Erreichbarkeit</strong> (im ganzen Saarland, von Saarbrücken über Merzig und Dillingen bis Neunkirchen und Homburg), <strong>faire Konditionen</strong>. Aktuell betreuen wir Software-Kunden vom Saarländer Handwerksbetrieb mit Excel-Problem bis zum SaaS-Startup mit 50.000 Nutzern.
             </p>
             <p>
               Das Resultat: Sie bekommen Berlin-Niveau, ohne Berlin zu bezahlen, mit jemand, der im Zweifel innerhalb von 90 Minuten persönlich bei Ihnen vor Ort sein kann.

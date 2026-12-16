@@ -46,7 +46,7 @@ export default function Home() {
             url: 'https://www.fylumarketing.de/',
             name: 'Fylu Marketing · Webdesign, SEO und Software aus dem Saarland',
             description:
-              'Fylu Marketing, Saarlouis: Websites, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
+              'Fylu Marketing, Saarland: Websites, SEO, Google Ads und Softwareentwicklung. Wir helfen Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             about: { '@id': 'https://www.fylumarketing.de/#organization' },

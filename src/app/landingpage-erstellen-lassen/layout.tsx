@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Landingpage erstellen lassen · Conversion-Landingpages | Fylu Marketing",
   description:
-    "Landingpage erstellen lassen aus Saarlouis: fokussierte Conversion-Seiten für Google Ads, Meta Ads und Kampagnen. Klare Struktur, saubere Messung, planbarer Aufbau.",
+    "Landingpage erstellen lassen aus dem Saarland: fokussierte Conversion-Seiten für Google Ads, Meta Ads und Kampagnen. Klare Struktur, saubere Messung, planbarer Aufbau.",
   keywords: [
     "Landingpage erstellen lassen",
     "Landingpage erstellen",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title:
       "Landingpage erstellen lassen · Conversion-Landingpages | Fylu Marketing",
     description:
-      "Fokussierte Conversion-Landingpages für Google Ads, Meta Ads und Kampagnen. Aus Saarlouis.",
+      "Fokussierte Conversion-Landingpages für Google Ads, Meta Ads und Kampagnen. Aus dem Saarland.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",

@@ -19,7 +19,7 @@ const softwareFaqs = (city: string) => [
   },
   {
     q: `Seid ihr in ${city} vor Ort oder remote?`,
-    a: `Fylu Marketing sitzt in Saarlouis, von dort sind alle Saarländer Orte inklusive ${city} in wenigen Minuten erreichbar. Standardmäßig arbeiten wir remote (effizienter, schneller), für Kick-off-Meetings und kritische Workshops kommen wir auf Wunsch vor Ort.`,
+    a: `Fylu Marketing sitzt im Saarland, von dort sind alle Saarländer Orte inklusive ${city} in wenigen Minuten erreichbar. Standardmäßig arbeiten wir remote (effizienter, schneller), für Kick-off-Meetings und kritische Workshops kommen wir auf Wunsch vor Ort.`,
   },
   {
     q: `Mit welchen Technologien arbeitet ihr?`,
@@ -49,7 +49,7 @@ export async function generateMetadata({
     ? `Software ${region.city} · Web-Apps, ERP & Automation · Fylu`
     : `Software ${region.city} | Fylu Programmierer Saarland`;
   const description = isTop
-    ? `Softwareentwicklung für ${region.city}: individuelle Web-Apps, ERP, CRM und API-Integrationen. Stack-transparent, persönliche Betreuung aus Saarlouis.`
+    ? `Softwareentwicklung für ${region.city}: individuelle Web-Apps, ERP, CRM und API-Integrationen. Stack-transparent, persönliche Betreuung aus dem Saarland.`
     : `Softwareentwicklung aus dem Saarland für ${region.city}: Web-Apps, ERP, CRM, Automatisierung.`;
   return {
     title,
@@ -112,7 +112,7 @@ export default async function SoftwareCityPage({
             '@type': 'Service',
             serviceType: 'Softwareentwicklung',
             name: `Software ${region.city}`,
-            description: `Softwareentwicklung für Unternehmen in ${region.city}: Web-Apps, ERP/CRM, API-Integration, Automatisierung. Aus Saarlouis für ${region.city} und das Saarland.`,
+            description: `Softwareentwicklung für Unternehmen in ${region.city}: Web-Apps, ERP/CRM, API-Integration, Automatisierung. Aus dem Saarland für ${region.city} und das Saarland.`,
             url,
             provider: { '@type': 'Organization', '@id': `${SITE}/#organization` },
             areaServed: {
@@ -148,7 +148,7 @@ export default async function SoftwareCityPage({
             '@id': `${url}#webpage`,
             url,
             name: `Software ${region.city} · Fylu Marketing`,
-            description: `Softwareentwicklung für Unternehmen in ${region.city}: Web-Apps, ERP, CRM, API- und AI-Integration. Aus Saarlouis, modern kalkuliert, transparente Konditionen.`,
+            description: `Softwareentwicklung für Unternehmen in ${region.city}: Web-Apps, ERP, CRM, API- und AI-Integration. Aus dem Saarland, modern kalkuliert, transparente Konditionen.`,
             inLanguage: 'de-DE',
             isPartOf: { '@id': `${SITE}/#website` },
             about: { '@type': 'Thing', name: `Softwareentwicklung ${region.city}` },
@@ -202,7 +202,7 @@ export default async function SoftwareCityPage({
           </FadeInSection>
           <FadeInSection delay={0.1}>
             <p data-speakable className="mt-7 text-lg md:text-xl text-stone-600 leading-relaxed max-w-3xl">
-              Custom-Software, Web-Apps, ERP- und CRM-Lösungen für {region.city} und Umgebung, entwickelt aus Saarlouis, mit modernem Tech-Stack und transparenten Konditionen statt Stundensatz. {region.intro}
+              Custom-Software, Web-Apps, ERP- und CRM-Lösungen für {region.city} und Umgebung, entwickelt aus dem Saarland, mit modernem Tech-Stack und transparenten Konditionen statt Stundensatz. {region.intro}
             </p>
           </FadeInSection>
           <FadeInSection delay={0.2}>

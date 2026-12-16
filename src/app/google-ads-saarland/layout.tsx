@@ -5,16 +5,15 @@ const URL = `${SITE}/google-ads-saarland`;
 
 export const metadata: Metadata = {
   title:
-    "Google Ads Agentur Saarland · Setup & Betreuung aus Saarlouis | Fylu Marketing",
+    "Google Ads Agentur Saarland · Setup & Betreuung aus dem Saarland | Fylu Marketing",
   description:
-    "Google Ads Agentur aus Saarlouis: Kampagnen-Setup, Conversion-Tracking, laufende Betreuung und Landingpage-Optimierung. Für qualifizierte Anfragen statt bloße Klicks. Saarland und deutschlandweit.",
+    "Google Ads Agentur aus dem Saarland: Kampagnen-Setup, Conversion-Tracking, laufende Betreuung und Landingpage-Optimierung. Für qualifizierte Anfragen statt bloße Klicks. Saarland und deutschlandweit.",
   keywords: [
     "Google Ads Agentur",
     "Google Ads Agentur Saarland",
     "Google Ads Betreuung",
     "Google Ads Saarland",
     "Google Ads Setup",
-    "Google Ads Saarlouis",
     "Google Ads Saarbrücken",
     "Ads Betreuung Saarland",
     "SEA Agentur Saarland",
@@ -25,9 +24,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Google Ads Agentur Saarland · Setup & Betreuung aus Saarlouis | Fylu Marketing",
+      "Google Ads Agentur Saarland · Setup & Betreuung aus dem Saarland | Fylu Marketing",
     description:
-      "Kampagnen-Setup, Conversion-Tracking, laufende Betreuung und Landingpage-Optimierung. Google Ads aus Saarlouis für qualifizierte Anfragen.",
+      "Kampagnen-Setup, Conversion-Tracking, laufende Betreuung und Landingpage-Optimierung. Google Ads aus dem Saarland für qualifizierte Anfragen.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -45,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Google Ads Agentur Saarland · Fylu Marketing",
     description:
-      "Setup, Conversion-Tracking und laufende Betreuung aus Saarlouis.",
+      "Setup, Conversion-Tracking und laufende Betreuung aus dem Saarland.",
     images: ["/herob.png"],
   },
 };

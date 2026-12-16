@@ -145,7 +145,7 @@ export default function LandingpageErstellenLassenPage() {
             >
               Fokussierte Landingpages für Google Ads, Meta Ads und
               Kampagnen. Klare Struktur, ein einziges Ziel pro Seite, saubere
-              Messung. Aus Saarlouis für Unternehmen im Saarland und
+              Messung. Für Unternehmen im Saarland und
               deutschlandweit.
             </p>
           </FadeInSection>

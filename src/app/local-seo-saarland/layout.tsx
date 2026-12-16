@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Local SEO Saarland · Google-Unternehmensprofil, NAP, Reviews | Fylu Marketing",
   description:
-    "Local SEO aus Saarlouis: Google-Unternehmensprofil optimieren lassen, NAP-Konsistenz, Reviews, lokale Backlinks und Karten-Sichtbarkeit für Unternehmen im Saarland.",
+    "Local SEO aus dem Saarland: Google-Unternehmensprofil optimieren lassen, NAP-Konsistenz, Reviews, lokale Backlinks und Karten-Sichtbarkeit für Unternehmen im Saarland.",
   keywords: [
     "Local SEO Saarland",
     "Local SEO Agentur",
@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     "GBP Optimierung Saarland",
     "NAP Konsistenz",
     "lokale Sichtbarkeit Google Maps",
-    "Local SEO Saarlouis",
     "Local SEO Saarbrücken",
   ],
   alternates: {
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     title:
       "Local SEO Saarland · Google-Unternehmensprofil, NAP, Reviews | Fylu Marketing",
     description:
-      "Google-Unternehmensprofil, NAP-Konsistenz, Reviews, lokale Backlinks und Karten-Sichtbarkeit aus Saarlouis.",
+      "Google-Unternehmensprofil, NAP-Konsistenz, Reviews, lokale Backlinks und Karten-Sichtbarkeit aus dem Saarland.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",

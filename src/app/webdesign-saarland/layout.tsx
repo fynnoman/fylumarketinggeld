@@ -5,14 +5,12 @@ const URL = `${SITE}/webdesign-saarland`;
 
 export const metadata: Metadata = {
   title:
-    "Webdesign Saarland · Webdesigner aus Saarlouis für Unternehmen | Fylu Marketing",
+    "Webdesign Saarland · Webdesigner aus dem Saarland für Unternehmen | Fylu Marketing",
   description:
-    "Webdesign Saarland vom Webdesigner aus Saarlouis. Websites für Unternehmen in Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg und dem gesamten Saarland. Sachlich, effizient, conversion-orientiert.",
+    "Webdesign Saarland vom Webdesigner aus dem Saarland. Websites für Unternehmen in Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg und dem gesamten Saarland. Sachlich, effizient, conversion-orientiert.",
   keywords: [
     "Webdesign Saarland",
     "Webdesigner Saarland",
-    "Webdesign Saarlouis",
-    "Webdesigner Saarlouis",
     "Webdesign Saarbrücken",
     "Webdesigner Saarbrücken",
     "Webdesign Merzig",
@@ -30,9 +28,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Webdesign Saarland · Webdesigner aus Saarlouis für Unternehmen | Fylu Marketing",
+      "Webdesign Saarland · Webdesigner aus dem Saarland für Unternehmen | Fylu Marketing",
     description:
-      "Webdesign Saarland vom Webdesigner aus Saarlouis. Für Unternehmen in Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg und dem gesamten Saarland.",
+      "Webdesign Saarland vom Webdesigner aus dem Saarland. Für Unternehmen in Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg und dem gesamten Saarland.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -42,7 +40,7 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "Webdesign Saarland · Fylu Marketing aus Saarlouis",
+        alt: "Webdesign Saarland · Fylu Marketing aus dem Saarland",
       },
     ],
   },
@@ -50,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Webdesign Saarland · Fylu Marketing",
     description:
-      "Webdesigner aus Saarlouis für Unternehmen im gesamten Saarland.",
+      "Webdesigner für Unternehmen im gesamten Saarland.",
     images: ["/herob.png"],
   },
 };
@@ -62,13 +60,12 @@ const serviceSchema = {
   name: "Webdesign Saarland",
   alternateName: [
     "Webdesigner Saarland",
-    "Webdesign Saarlouis",
     "Webdesign Saarbrücken",
     "Webdesign Agentur Saarland",
   ],
   serviceType: "Webdesign",
   description:
-    "Individuelles Webdesign aus Saarlouis für Unternehmen im gesamten Saarland: Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg, Völklingen, Dillingen und Umgebung.",
+    "Individuelles Webdesign aus dem Saarland für Unternehmen im gesamten Saarland: Saarbrücken, Saarlouis, Merzig, Neunkirchen, Homburg, Völklingen, Dillingen und Umgebung.",
   provider: { "@id": `${SITE}/#organization` },
   areaServed: [
     { "@type": "State", name: "Saarland" },

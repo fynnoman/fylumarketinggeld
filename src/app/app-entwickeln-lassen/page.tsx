@@ -190,7 +190,7 @@ export default function AppEntwickelnLassenPage() {
             <p data-speakable className="mt-8 text-lg md:text-[1.1rem] text-stone-600 leading-relaxed max-w-3xl">
               Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz
               aufzubauen und zu skalieren. Web-Apps, PWAs, iOS und Android,
-              entwickelt aus Saarlouis. Mit einem Stack, der auch in fünf Jahren
+              entwickelt aus dem Saarland. Mit einem Stack, der auch in fünf Jahren
               noch wartbar ist (React Native, Next.js, TypeScript, Cloud-Native).
               App-Store-fertig, mit laufender Begleitung nach Live-Gang. Mehr Tiefe
               zur{' '}

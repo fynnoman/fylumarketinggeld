@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Webdesign Autoaufbereitung · Website für Fahrzeugaufbereiter | Fylu Marketing",
   description:
-    "Websites für Autoaufbereitung und Fahrzeugaufbereitung: klare Leistungsstruktur, Vorher-Nachher-Referenzen und lokale Sichtbarkeit. Aus Saarlouis für Betriebe im Saarland und deutschlandweit.",
+    "Websites für Autoaufbereitung und Fahrzeugaufbereitung: klare Leistungsstruktur, Vorher-Nachher-Referenzen und lokale Sichtbarkeit. Aus dem Saarland für Betriebe im Saarland und deutschlandweit.",
   keywords: [
     "Webdesign Autoaufbereitung",
     "Website Autoaufbereitung",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Webdesign Autoaufbereitung · Fylu Marketing",
     description:
-      "Websites für Autoaufbereitung und Fahrzeugaufbereitung. Aus Saarlouis.",
+      "Websites für Autoaufbereitung und Fahrzeugaufbereitung. Aus dem Saarland.",
     images: ["/herob.png"],
   },
 };

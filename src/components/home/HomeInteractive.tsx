@@ -81,7 +81,7 @@ export function HomeFooter() {
           <div className="ap-foot__brand">
             <h3>Fylu Marketing</h3>
             <p>
-              Marke, Website und Sichtbarkeit aus Saarlouis. Im Saarland
+              Marke, Website und Sichtbarkeit aus dem Saarland. Im Saarland
               zuhause, für Unternehmen überall.
             </p>
           </div>
@@ -146,7 +146,7 @@ export function HomeFooter() {
             © {new Date().getFullYear()} Fylu Marketing. Alle Rechte
             vorbehalten.
           </span>
-          <span>Saarlouis, Saarland</span>
+          <span>Saarland</span>
         </div>
       </div>
     </footer>

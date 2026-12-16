@@ -6,7 +6,7 @@ const blocks = [
     title: 'Marke',
     img: '/milana.jpeg',
     pos: '50% 30%',
-    caption: 'Milana Kollmann, Saarlouis',
+    caption: 'Milana Kollmann, Saarland',
     items: [
       'Positionierung und Naming',
       'Logo und Corporate Design',
@@ -34,6 +34,7 @@ const blocks = [
     img: '/salif-hero.png',
     pos: 'top center',
     caption: 'SALIF Gebäudeservice, Pirmasens',
+    url: 'https://salif-gebaeudeservice.de',
     items: [
       'Technisches SEO und Local SEO',
       'GEO für Google AI Overviews, ChatGPT und Perplexity',
@@ -85,7 +86,15 @@ export default function HomeServices() {
                   <div>
                     <Image src={b.img} alt={`Projekt ${b.caption}`} fill sizes="(max-width: 767px) 92vw, 220px" style={{ objectPosition: b.pos }} />
                   </div>
-                  <figcaption>{b.caption}</figcaption>
+                  <figcaption>
+                    {b.url ? (
+                      <a href={b.url} target="_blank" rel="noopener noreferrer" className="fy-link">
+                        {b.caption}
+                      </a>
+                    ) : (
+                      b.caption
+                    )}
+                  </figcaption>
                 </figure>
                 <div data-reveal style={{ ['--d' as string]: 2, flex: 1 }}>
                   <ul>

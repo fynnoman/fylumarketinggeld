@@ -46,7 +46,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-stone-400 text-sm leading-relaxed max-w-sm mb-6">
-              Fylu Marketing aus Saarlouis. Marke, Website, SEO, GEO und
+              Fylu Marketing aus dem Saarland. Marke, Website, SEO, GEO und
               Google Ads für Unternehmen jeder Phase, vom ersten Auftritt bis
               zur Skalierung.
             </p>
@@ -114,7 +114,7 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Fylu Marketing. Alle Rechte
             vorbehalten.
           </p>
-          <p className="text-stone-500">Saarlouis · Saarland</p>
+          <p className="text-stone-500">Saarland</p>
         </div>
       </div>
     </footer>

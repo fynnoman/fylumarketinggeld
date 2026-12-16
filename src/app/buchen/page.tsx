@@ -5,7 +5,7 @@ const SITE = 'https://www.fylumarketing.de';
 const URL = `${SITE}/buchen`;
 
 export const metadata: Metadata = {
-	title: 'Kostenloses Erstgespräch buchen · Fylu Marketing Saarlouis',
+	title: 'Kostenloses Erstgespräch buchen · Fylu Marketing Saarland',
 	description:
 		'Kostenloses Erstgespräch mit Ihrem Ansprechpartner. 15 bis 30 Minuten. Persönlich, unverbindlich, direkt Termin buchen oder per WhatsApp schreiben.',
 	robots: { index: true, follow: true },

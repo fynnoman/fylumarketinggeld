@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Programmierer Saarland | Webentwickler & Software-Entwickler | Fylu",
     description:
-      "Erfahrener Programmierer aus Saarlouis: Webentwicklung, Software-Entwicklung, Full-Stack. Projekte zu transparenten Konditionen für Unternehmen im Saarland.",
+      "Erfahrener Programmierer aus dem Saarland: Webentwicklung, Software-Entwicklung, Full-Stack. Projekte zu transparenten Konditionen für Unternehmen im Saarland.",
     url: "https://www.fylumarketing.de/programmierer-saarland",
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "Programmierer Saarland | Fylu aus Saarlouis",
+        alt: "Programmierer Saarland | Fylu aus dem Saarland",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Programmierer Saarland | Fylu aus Saarlouis",
+    title: "Programmierer Saarland | Fylu aus dem Saarland",
     description: "Webentwickler & Software-Entwickler aus dem Saarland. Transparente Konditionen statt Stundensatz.",
     images: ["/herob.png"],
   },

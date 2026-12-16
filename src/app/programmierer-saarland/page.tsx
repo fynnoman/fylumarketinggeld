@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: 'Bist du Freelancer oder eine Agentur?',
-    a: 'Fylu Marketing ist eine Agentur mit hybrider Struktur. Kern ist ein festes Team rund um Fynn Schulz (Inhaber, Saarlouis). Für spezialisierte Disziplinen (z.B. Cloud-Infrastruktur, AI-Integration, mobile Native-Apps) ziehen wir geprüfte Spezialisten aus unserem Netzwerk hinzu. Sie haben aber immer einen festen Ansprechpartner.',
+    a: 'Fylu Marketing ist eine Agentur mit hybrider Struktur. Kern ist ein festes Team rund um Fynn Schulz (Inhaber, Saarland). Für spezialisierte Disziplinen (z.B. Cloud-Infrastruktur, AI-Integration, mobile Native-Apps) ziehen wir geprüfte Spezialisten aus unserem Netzwerk hinzu. Sie haben aber immer einen festen Ansprechpartner.',
   },
   {
     q: 'Welche Programmiersprachen und Frameworks beherrscht ihr?',
@@ -78,7 +78,7 @@ export default function ProgrammiererSaarlandPage() {
             serviceType: 'Programmierung',
             name: 'Programmierer Saarland',
             description:
-              'Erfahrener Programmierer aus Saarlouis: Webentwicklung, Software-Entwicklung, Full-Stack-Entwicklung. TypeScript, React, Next.js, Node.js, Python. Transparente Konditionen statt Stundensatz.',
+              'Erfahrener Programmierer aus dem Saarland: Webentwicklung, Software-Entwicklung, Full-Stack-Entwicklung. TypeScript, React, Next.js, Node.js, Python. Transparente Konditionen statt Stundensatz.',
             url: 'https://www.fylumarketing.de/programmierer-saarland',
             provider: {
               '@type': 'Organization',

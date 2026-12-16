@@ -70,7 +70,7 @@ export default function GoogleAdsSaarlandPage() {
             '@context': 'https://schema.org',
             '@type': 'LocalBusiness',
             name: 'Fylu Marketing · Google Ads Saarland',
-            description: 'Google Ads aus Saarlouis. Setup und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
+            description: 'Google Ads aus dem Saarland. Setup und laufende Betreuung. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
             url: 'https://www.fylumarketing.de/google-ads-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
@@ -88,7 +88,7 @@ export default function GoogleAdsSaarlandPage() {
             '@id': 'https://www.fylumarketing.de/google-ads-saarland#service',
             name: 'Google Ads Saarland',
             description:
-              'Google-Ads-Setup, laufende Betreuung, Conversion-Tracking und Landing-Page-Optimierung aus Saarlouis. Fokus auf qualifizierte Anfragen, nicht auf bloße Klicks.',
+              'Google-Ads-Setup, laufende Betreuung, Conversion-Tracking und Landing-Page-Optimierung aus dem Saarland. Fokus auf qualifizierte Anfragen, nicht auf bloße Klicks.',
             serviceType: 'Google Ads',
             url: 'https://www.fylumarketing.de/google-ads-saarland',
             provider: { '@id': 'https://www.fylumarketing.de/#organization' },
@@ -114,7 +114,7 @@ export default function GoogleAdsSaarlandPage() {
             url: 'https://www.fylumarketing.de/google-ads-saarland',
             name: 'Google Ads Saarland · Fylu Marketing',
             description:
-              'Google Ads aus Saarlouis: Setup, laufende Betreuung, Conversion-Tracking und Landing-Page-Optimierung für qualifizierte Anfragen.',
+              'Google Ads aus dem Saarland: Setup, laufende Betreuung, Conversion-Tracking und Landing-Page-Optimierung für qualifizierte Anfragen.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             mainEntity: { '@id': 'https://www.fylumarketing.de/google-ads-saarland#service' },
@@ -191,7 +191,7 @@ export default function GoogleAdsSaarlandPage() {
             <p data-speakable className="mt-8 text-lg md:text-[1.1rem] text-stone-600 leading-relaxed max-w-2xl">
               Sofortige Reichweite für Menschen, die bereits nach Ihrer Leistung
               suchen. Fylu Marketing hilft Unternehmen jeder Phase, ihre
-              Online-Präsenz aufzubauen und zu skalieren. Aus Saarlouis, klar
+              Online-Präsenz aufzubauen und zu skalieren. Aus dem Saarland, klar
               geführt und messbar gerahmt.
             </p>
           </FadeInSection>
@@ -235,7 +235,7 @@ export default function GoogleAdsSaarlandPage() {
           <FadeInSection delay={0.08}>
             <div className="prose prose-lg prose-stone max-w-none mt-10">
               <p className="text-stone-700 text-[1.05rem] md:text-[1.1rem] leading-[1.7]">
-                Wer bei Google „Kanzlei Saarbrücken" oder „Handwerker Saarlouis"
+                Wer bei Google „Kanzlei Saarbrücken" oder „Handwerker Homburg"
                 eingibt, hat bereits eine Absicht. Google Ads führt Ihre Präsenz
                 genau dort hin, wo diese Absicht landet: oberhalb der organischen
                 Ergebnisse, sichtbar ab Tag eins.

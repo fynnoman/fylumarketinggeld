@@ -109,7 +109,7 @@ export default function WebdesignSaarlandPage() {
             '@type': 'LocalBusiness',
             name: 'Fylu Marketing · Webdesign Saarland',
             description:
-              'Marketing-Agentur aus Saarlouis. Websites, die aus Besuchern Kunden machen. Für Unternehmen jeder Phase im Saarland und deutschlandweit.',
+              'Marketing-Agentur aus dem Saarland. Websites, die aus Besuchern Kunden machen. Für Unternehmen jeder Phase im Saarland und deutschlandweit.',
             url: 'https://www.fylumarketing.de/webdesign-saarland',
             telephone: '+4915168488999',
             email: 'kontakt@fylumarketing.de',
@@ -151,7 +151,7 @@ export default function WebdesignSaarlandPage() {
             url: 'https://www.fylumarketing.de/webdesign-saarland',
             name: 'Webdesign Saarland · Websites, die aus Besuchern Kunden machen',
             description:
-              'Webdesign aus Saarlouis für Unternehmen jeder Phase. Vom ersten Auftritt bis zur Skalierung.',
+              'Webdesign aus dem Saarland für Unternehmen jeder Phase. Vom ersten Auftritt bis zur Skalierung.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             mainEntity: { '@id': 'https://www.fylumarketing.de/webdesign-saarland#service' },
@@ -218,7 +218,7 @@ export default function WebdesignSaarlandPage() {
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-500" />
               </span>
               <span className="text-[11px] font-medium tracking-[0.22em] uppercase text-stone-700">
-                Fylu Marketing · Saarlouis · Kapazität für 2026
+                Fylu Marketing · Saarland · Kapazität für 2026
               </span>
             </div>
           </FadeInSection>
@@ -236,7 +236,7 @@ export default function WebdesignSaarlandPage() {
             <p data-speakable className="mt-8 text-lg md:text-[1.15rem] text-stone-600 leading-relaxed max-w-2xl">
               Wir bauen Websites, die aus Besuchern Kunden machen. Vom ersten
               Auftritt bis zur Skalierung, im Saarland und deutschlandweit.
-              Fylu Marketing ist eure Agentur aus Saarlouis für sichtbare,
+              Fylu Marketing ist eure Agentur aus dem Saarland für sichtbare,
               messbar wirksame Online-Präsenz.
             </p>
           </FadeInSection>

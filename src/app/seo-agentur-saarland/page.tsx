@@ -31,7 +31,7 @@ export default function SeoAgenturSaarlandPage() {
             "@id": `${URL}#service`,
             name: "SEO-Agentur Saarland",
             description:
-              "SEO-Foundation, Content-Aufbau, Local SEO und laufende Betreuung aus Saarlouis. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.",
+              "SEO-Foundation, Content-Aufbau, Local SEO und laufende Betreuung aus dem Saarland. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.",
             serviceType: "Suchmaschinenoptimierung",
             url: URL,
             provider: { "@id": `${SITE}/#organization` },
@@ -57,7 +57,7 @@ export default function SeoAgenturSaarlandPage() {
             url: URL,
             name: "SEO-Agentur Saarland",
             description:
-              "SEO-Agentur aus Saarlouis für Unternehmen jeder Phase im Saarland und deutschlandweit. Foundation, Content-Aufbau, Local SEO, laufende Betreuung.",
+              "SEO-Agentur aus dem Saarland für Unternehmen jeder Phase im Saarland und deutschlandweit. Foundation, Content-Aufbau, Local SEO, laufende Betreuung.",
             inLanguage: "de-DE",
             isPartOf: { "@id": `${SITE}/#website` },
             about: { "@type": "Thing", name: "Suchmaschinenoptimierung (SEO)" },
@@ -105,7 +105,7 @@ export default function SeoAgenturSaarlandPage() {
             <p data-speakable className="text-lg md:text-xl text-stone-700 leading-relaxed mb-8">
               Wie Sie unter den vielen SEO-Anbietern im Saarland eine finden,
               die transparent kalkuliert, ehrlich einschätzt und langfristig
-              arbeitet. Und wie Fylu Marketing als Ansprechpartner in Saarlouis
+              arbeitet. Und wie Fylu Marketing als Ansprechpartner im Saarland
               diese Zusammenarbeit umsetzt.
             </p>
             <div className="flex flex-wrap gap-3">

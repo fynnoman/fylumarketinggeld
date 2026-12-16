@@ -6,7 +6,7 @@ import FadeInSection from '@/components/animated/FadeInSection';
 const faqs = [
   {
     q: 'Was ist Local SEO?',
-    a: 'Local SEO ist die gezielte Optimierung Ihrer digitalen Präsenz für Suchanfragen mit lokalem Bezug wie „Kanzlei Saarbrücken", „Zahnarzt Merzig" oder „Handwerker Saarlouis". Kernstück ist das Google-Unternehmensprofil, ergänzt durch NAP-Konsistenz, lokale Backlinks, Reviews und strukturierte Daten auf der Website.',
+    a: 'Local SEO ist die gezielte Optimierung Ihrer digitalen Präsenz für Suchanfragen mit lokalem Bezug wie „Kanzlei Saarbrücken", „Zahnarzt Merzig" oder „Handwerker Homburg". Kernstück ist das Google-Unternehmensprofil, ergänzt durch NAP-Konsistenz, lokale Backlinks, Reviews und strukturierte Daten auf der Website.',
   },
   {
     q: 'Was ist NAP-Konsistenz?',
@@ -115,7 +115,7 @@ export default function LocalSeoSaarlandPage() {
             '@id': 'https://www.fylumarketing.de/local-seo-saarland#service',
             name: 'Local SEO Saarland',
             description:
-              'Google-Unternehmensprofil, NAP-Konsistenz, Reviews und lokale Signale aus Saarlouis. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
+              'Google-Unternehmensprofil, NAP-Konsistenz, Reviews und lokale Signale aus dem Saarland. Fylu Marketing hilft Unternehmen jeder Phase, ihre Online-Präsenz aufzubauen und zu skalieren.',
             serviceType: 'Local SEO',
             url: 'https://www.fylumarketing.de/local-seo-saarland',
             provider: { '@id': 'https://www.fylumarketing.de/#organization' },
@@ -141,7 +141,7 @@ export default function LocalSeoSaarlandPage() {
             url: 'https://www.fylumarketing.de/local-seo-saarland',
             name: 'Local SEO Saarland · Fylu Marketing',
             description:
-              'Google-Unternehmensprofil, NAP-Konsistenz, Reviews und lokale Backlinks aus Saarlouis.',
+              'Google-Unternehmensprofil, NAP-Konsistenz, Reviews und lokale Backlinks aus dem Saarland.',
             inLanguage: 'de-DE',
             isPartOf: { '@id': 'https://www.fylumarketing.de/#website' },
             mainEntity: { '@id': 'https://www.fylumarketing.de/local-seo-saarland#service' },

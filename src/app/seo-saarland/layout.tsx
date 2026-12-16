@@ -7,10 +7,9 @@ export const metadata: Metadata = {
   title:
     "SEO Saarland · Suchmaschinenoptimierung für Unternehmen | Fylu Marketing",
   description:
-    "SEO aus Saarlouis für Unternehmen im Saarland und deutschlandweit: technische Foundation, Content-Cluster, Local SEO und laufende Betreuung. Für nachhaltige Sichtbarkeit bei Google und in AI-Suchsystemen.",
+    "SEO für Unternehmen im Saarland und deutschlandweit: technische Foundation, Content-Cluster, Local SEO und laufende Betreuung. Für nachhaltige Sichtbarkeit bei Google und in AI-Suchsystemen.",
   keywords: [
     "SEO Saarland",
-    "SEO Saarlouis",
     "SEO Saarbrücken",
     "SEO Optimierung Saarland",
     "Suchmaschinenoptimierung Saarland",
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     title:
       "SEO Saarland · Suchmaschinenoptimierung für Unternehmen | Fylu Marketing",
     description:
-      "Technische Foundation, Content-Cluster, Local SEO und laufende Betreuung. SEO aus Saarlouis für Unternehmen jeder Phase.",
+      "Technische Foundation, Content-Cluster, Local SEO und laufende Betreuung. SEO aus dem Saarland für Unternehmen jeder Phase.",
     url: URL,
     siteName: "Fylu Marketing",
     locale: "de_DE",
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
         url: "/herob.png",
         width: 1200,
         height: 630,
-        alt: "SEO Saarland · Fylu Marketing aus Saarlouis",
+        alt: "SEO Saarland · Fylu Marketing aus dem Saarland",
       },
     ],
   },
@@ -44,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SEO Saarland · Fylu Marketing",
     description:
-      "Foundation, Content, Local-Signale und laufende Betreuung aus Saarlouis.",
+      "Foundation, Content, Local-Signale und laufende Betreuung aus dem Saarland.",
     images: ["/herob.png"],
   },
 };
@@ -56,7 +55,7 @@ const serviceSchema = {
   name: "SEO Saarland",
   serviceType: "Suchmaschinenoptimierung",
   description:
-    "Fylu Marketing bietet SEO aus Saarlouis für Unternehmen im Saarland und deutschlandweit: technische Foundation, Content-Cluster, Local-Signale und laufende Betreuung.",
+    "Fylu Marketing bietet SEO für Unternehmen im Saarland und deutschlandweit: technische Foundation, Content-Cluster, Local-Signale und laufende Betreuung.",
   provider: { "@id": `${SITE}/#organization` },
   areaServed: [
     { "@type": "State", name: "Saarland" },
