@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Geist } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import CookieBanner from "@/components/CookieBanner";
 import GtagLoader from "@/components/GtagLoader";
@@ -9,19 +9,24 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { computeAggregateRating } from "@/lib/testimonials";
 import "./globals.css";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
+// Schriften liegen im Projekt, damit der Build nicht von Google Fonts abhaengt.
+const fraunces = localFont({
+  src: [
+    { path: "./fonts/fraunces-latin.woff2", weight: "300 800", style: "normal" },
+    { path: "./fonts/fraunces-italic-latin.woff2", weight: "300 800", style: "italic" },
+  ],
   display: "swap",
   variable: "--font-fraunces",
-  style: ["normal", "italic"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
-const geist = Geist({
-  subsets: ["latin"],
+const geist = localFont({
+  src: "./fonts/geist-latin.woff2",
+  weight: "300 700",
+  style: "normal",
   display: "swap",
   variable: "--font-geist",
-  weight: ["300", "400", "500", "600", "700"],
+  fallback: ["system-ui", "-apple-system", "Segoe UI", "Arial", "sans-serif"],
 });
 
 export const metadata: Metadata = {
