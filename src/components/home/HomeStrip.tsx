@@ -28,7 +28,7 @@ const rows: Part[][] = [
     { word: 'Infrastruktur' },
     { img: '/staudt-hero.png', alt: 'Website Fahrzeugtechnik Staudt', pos: 'top' },
     { word: 'Wachstum' },
-    { img: '/milana.jpeg', alt: 'Milana Kollmann', pos: '50% 60%' },
+    { img: '/milana.jpeg', alt: 'Milana Kollmann', pos: '50% 50%' },
     { word: 'Infrastruktur' },
     { img: '/salif-hero.png', alt: 'Website SALIF Gebäudeservice', pos: 'top' },
   ],
